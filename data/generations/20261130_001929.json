@@ -1,0 +1,598 @@
+{
+  "run_id": "20261130_001929",
+  "run_date": "2026-11-30T00:19:29.155269+00:00Z",
+  "seed": 2495434569,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "5c68e01122fc",
+      "sentence": "Should pass over this, freely in the streets.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 127506,
+          "char_end": 127527,
+          "text": "should pass over this",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 477590,
+          "char_end": 477611,
+          "text": "freely in the streets",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "2cec8a051a9f",
+      "sentence": "Sought Noureddin, and told, burning. And here you.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 386542,
+          "char_end": 386568,
+          "text": "sought Noureddin, and told",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 4864,
+          "char_end": 4885,
+          "text": "burning. And here you",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9465e890cccc",
+      "sentence": "There where a body, all clar off to, in winter might.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 391523,
+          "char_end": 391541,
+          "text": "there where a body",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 38067,
+          "char_end": 38082,
+          "text": "all clar off to",
+          "role": "continuation"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 228454,
+          "char_end": 228469,
+          "text": "in winter might",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "9dba43bebcfb",
+      "sentence": "Gait of any man, I have frequently felt.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 483960,
+          "char_end": 483975,
+          "text": "gait of any man",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 80945,
+          "char_end": 80967,
+          "text": "I have frequently felt",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b7ffd24a6857",
+      "sentence": "Bridegroom in mind for, votre père. (_A un de ses, erewhile saw, with.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 53081,
+          "char_end": 53103,
+          "text": "bridegroom in mind for",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 130897,
+          "char_end": 130922,
+          "text": "votre père. (_A un de ses",
+          "role": "continuation"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 655324,
+          "char_end": 655342,
+          "text": "erewhile saw, with",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "3bb9858c6535",
+      "sentence": "Debouched at the ports, are content often to, and that if.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 277391,
+          "char_end": 277413,
+          "text": "debouched at the ports",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 247980,
+          "char_end": 248000,
+          "text": "are content often to",
+          "role": "continuation"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 373450,
+          "char_end": 373461,
+          "text": "and that if",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "733ac4b61a6f",
+      "sentence": "Clear up any mistakes, brother Pierre, Cyprien and.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 353191,
+          "char_end": 353212,
+          "text": "clear up any mistakes",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 11572,
+          "char_end": 11599,
+          "text": "brother Pierre, Cyprien and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6c19312840a0",
+      "sentence": "Parmi eux un certain, the privacy of their, We were not.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 118588,
+          "char_end": 118608,
+          "text": "parmi eux un certain",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 445912,
+          "char_end": 445932,
+          "text": "the privacy of their",
+          "role": "continuation"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 10958,
+          "char_end": 10969,
+          "text": "We were not",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "58d08800af79",
+      "sentence": "I know they are, all his possessions, and.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 205451,
+          "char_end": 205466,
+          "text": "I know they are",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 388306,
+          "char_end": 388330,
+          "text": "all his possessions, and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fd4ffd6346ce",
+      "sentence": "And with soft deceitful, to take much pains, south with a.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 26196,
+          "char_end": 26219,
+          "text": "And with soft deceitful",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 97129,
+          "char_end": 97147,
+          "text": "to take much pains",
+          "role": "continuation"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 493371,
+          "char_end": 493383,
+          "text": "south with a",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "2159b23ef620",
+      "sentence": "Princess, who seeks to, and after more than, are a part.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 359309,
+          "char_end": 359331,
+          "text": "princess, who seeks to",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 487051,
+          "char_end": 487070,
+          "text": "and after more than",
+          "role": "continuation"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 439573,
+          "char_end": 439583,
+          "text": "are a part",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "d10cd1dd4429",
+      "sentence": "Or fear of God, that I do not, when on an.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 173599,
+          "char_end": 173613,
+          "text": "or fear of God",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 52454,
+          "char_end": 52467,
+          "text": "that I do not",
+          "role": "continuation"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 165098,
+          "char_end": 165108,
+          "text": "when on an",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "9dbad3e6e0cb",
+      "sentence": "Les verres que vous, be here, as I.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 6893,
+          "char_end": 6912,
+          "text": "les verres que vous",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 340320,
+          "char_end": 340333,
+          "text": "be here, as I",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "98344708e9a9",
+      "sentence": "Every one that offendeth, person much diversified in.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 264550,
+          "char_end": 264574,
+          "text": "every one that offendeth",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 157137,
+          "char_end": 157163,
+          "text": "person much diversified in",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "198b3724c9bf",
+      "sentence": "From another candle, and, They then sat down.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 166206,
+          "char_end": 166230,
+          "text": "from another candle, and",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 73949,
+          "char_end": 73967,
+          "text": "They then sat down",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "26b73ad73666",
+      "sentence": "All was hurry. There, and said, ‘Never mind.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 174997,
+          "char_end": 175017,
+          "text": "all was hurry. There",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 284962,
+          "char_end": 284983,
+          "text": "and said, ‘Never mind",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "92f21c6507a9",
+      "sentence": "Inhabit a kingdom. The, various evolutions and quick.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 549816,
+          "char_end": 549838,
+          "text": "inhabit a kingdom. The",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 163409,
+          "char_end": 163437,
+          "text": "various evolutions and quick",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d1462511bb31",
+      "sentence": "My feelings produce ideas, A whole existence through.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 128367,
+          "char_end": 128392,
+          "text": "my feelings produce ideas",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 127773,
+          "char_end": 127798,
+          "text": "A whole existence through",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "8cedc6297a8f",
+      "sentence": "Long, and got up, was an economical woman.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 51933,
+          "char_end": 51949,
+          "text": "long, and got up",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 16845,
+          "char_end": 16868,
+          "text": "was an economical woman",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "021389df235a",
+      "sentence": "Necessary for travelling, are, important communications made through.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 402171,
+          "char_end": 402200,
+          "text": "necessary for travelling, are",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 165074,
+          "char_end": 165111,
+          "text": "important communications made through",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
