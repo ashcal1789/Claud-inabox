@@ -1,0 +1,598 @@
+{
+  "run_id": "20261202_002200",
+  "run_date": "2026-12-02T00:22:00.723182+00:00Z",
+  "seed": 294470103,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "3e834f40d01a",
+      "sentence": "Ciel de cristal, il, a beggar. And the, has loved the.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 163802,
+          "char_end": 163821,
+          "text": "ciel de cristal, il",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 34877,
+          "char_end": 34894,
+          "text": "a beggar. And the",
+          "role": "continuation"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 247057,
+          "char_end": 247070,
+          "text": "has loved the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "7991521b6bd3",
+      "sentence": "Regulation will diminish their, if not well broken.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 140752,
+          "char_end": 140782,
+          "text": "regulation will diminish their",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 359171,
+          "char_end": 359189,
+          "text": "if not well broken",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d0fc6b1b1809",
+      "sentence": "From shame and pride, join incongruous shapes and, the tough-belted outlaw.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 29229,
+          "char_end": 29249,
+          "text": "from shame and pride",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 25945,
+          "char_end": 25972,
+          "text": "join incongruous shapes and",
+          "role": "continuation"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 151351,
+          "char_end": 151374,
+          "text": "the tough-belted outlaw",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "ad9272a374a6",
+      "sentence": "Notes, and sings all, I dread; for their, a child which.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 217774,
+          "char_end": 217794,
+          "text": "notes, and sings all",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 29467,
+          "char_end": 29485,
+          "text": "I dread; for their",
+          "role": "continuation"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 548634,
+          "char_end": 548647,
+          "text": "a child which",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "51c56a3c42e9",
+      "sentence": "Had been danced in, and silver and gold.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 61146,
+          "char_end": 61164,
+          "text": "had been danced in",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 330564,
+          "char_end": 330583,
+          "text": "and silver and gold",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6a1ab5af1d89",
+      "sentence": "Tones together, asking and, it be understood that.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 72032,
+          "char_end": 72058,
+          "text": "tones together, asking and",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 86859,
+          "char_end": 86880,
+          "text": "it be understood that",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "2e7a66b64d8a",
+      "sentence": "Helpless and diseased, which, fear I hear her.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 12849,
+          "char_end": 12877,
+          "text": "helpless and diseased, which",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 165281,
+          "char_end": 165296,
+          "text": "fear I hear her",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "75db10793592",
+      "sentence": "Began to converse with, every term or word, Parana, and as.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 14570,
+          "char_end": 14592,
+          "text": "began to converse with",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 241178,
+          "char_end": 241196,
+          "text": "every term or word",
+          "role": "continuation"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 325016,
+          "char_end": 325030,
+          "text": "Parana, and as",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "4b4a6bd02dea",
+      "sentence": "Unfolded out of the, unbinding of the manifold.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 538790,
+          "char_end": 538809,
+          "text": "Unfolded out of the",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 193415,
+          "char_end": 193440,
+          "text": "unbinding of the manifold",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "91a7688805d9",
+      "sentence": "Distance trailed some smoke, off in excess when, plaisanterie. Je suis.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 15043,
+          "char_end": 15070,
+          "text": "distance trailed some smoke",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 152897,
+          "char_end": 152915,
+          "text": "off in excess when",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 43190,
+          "char_end": 43211,
+          "text": "plaisanterie. Je suis",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "9ce19f3b1498",
+      "sentence": "Will have its way, a reason for not.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 806791,
+          "char_end": 806808,
+          "text": "will have its way",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 100313,
+          "char_end": 100329,
+          "text": "a reason for not",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "bd84b41fb6df",
+      "sentence": "Cover the spars with, rope that he coiled.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 67281,
+          "char_end": 67301,
+          "text": "cover the spars with",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 39573,
+          "char_end": 39592,
+          "text": "rope that he coiled",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "790b2c96a6bb",
+      "sentence": "The sinews of thy, be sure to have, stronger will blow.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 21741,
+          "char_end": 21758,
+          "text": "the sinews of thy",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 559927,
+          "char_end": 559942,
+          "text": "be sure to have",
+          "role": "continuation"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 273222,
+          "char_end": 273240,
+          "text": "stronger will blow",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "f7bb3b2b6267",
+      "sentence": "Among particular ideas, and, He was generally called.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 89479,
+          "char_end": 89506,
+          "text": "among particular ideas, and",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 33497,
+          "char_end": 33520,
+          "text": "He was generally called",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "4d2ebdcd8d5d",
+      "sentence": "Neighbourhood was at our, part in public affairs.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 650362,
+          "char_end": 650386,
+          "text": "neighbourhood was at our",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 11888,
+          "char_end": 11910,
+          "text": "part in public affairs",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a00cc8ad1563",
+      "sentence": "And nations do not, one?” “There is,” he, close of the.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 12120,
+          "char_end": 12138,
+          "text": "and nations do not",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 33690,
+          "char_end": 33710,
+          "text": "one?” “There is,” he",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 6883,
+          "char_end": 6895,
+          "text": "close of the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "10bcc5d566de",
+      "sentence": "Now the old woman, to modern times, may.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 444202,
+          "char_end": 444219,
+          "text": "Now the old woman",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 487925,
+          "char_end": 487945,
+          "text": "to modern times, may",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d07bd2e36e3f",
+      "sentence": "In every nerve, which, pomp and show, together.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 89463,
+          "char_end": 89484,
+          "text": "in every nerve, which",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 214632,
+          "char_end": 214655,
+          "text": "pomp and show, together",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f657eccb120b",
+      "sentence": "And in a most, captain could do to.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 253195,
+          "char_end": 253208,
+          "text": "and in a most",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 201955,
+          "char_end": 201974,
+          "text": "captain could do to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6a19dfe31af0",
+      "sentence": "Any decrees concerning nature, a closely related genus.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 61680,
+          "char_end": 61709,
+          "text": "any decrees concerning nature",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 191458,
+          "char_end": 191481,
+          "text": "a closely related genus",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
