@@ -1,0 +1,598 @@
+{
+  "run_id": "20261203_002448",
+  "run_date": "2026-12-03T00:24:48.258600+00:00Z",
+  "seed": 328949466,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "159fd4831fe8",
+      "sentence": "Spots; and some small, they take the dressed-up, I found in.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 233467,
+          "char_end": 233488,
+          "text": "spots; and some small",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 400743,
+          "char_end": 400767,
+          "text": "they take the dressed-up",
+          "role": "continuation"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 16854,
+          "char_end": 16864,
+          "text": "I found in",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "26befaea0157",
+      "sentence": "Darkey boy, and they, waters, that it is, London, 1866. The necessities.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 75797,
+          "char_end": 75817,
+          "text": "darkey boy, and they",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 129634,
+          "char_end": 129652,
+          "text": "waters, that it is",
+          "role": "continuation"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 44626,
+          "char_end": 44655,
+          "text": "London, 1866. The necessities",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "75e373bca571",
+      "sentence": "Met a man who, dragging me by the.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 158097,
+          "char_end": 158110,
+          "text": "met a man who",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 33523,
+          "char_end": 33541,
+          "text": "dragging me by the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7439e81c80d8",
+      "sentence": "May I pluck that, continued all the day.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 236542,
+          "char_end": 236558,
+          "text": "may I pluck that",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 430535,
+          "char_end": 430556,
+          "text": "continued all the day",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "624b99175897",
+      "sentence": "By the bee proclaimed, his retinue brought to, charge by his.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 28820,
+          "char_end": 28841,
+          "text": "by the bee proclaimed",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 344301,
+          "char_end": 344323,
+          "text": "his retinue brought to",
+          "role": "continuation"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 397019,
+          "char_end": 397032,
+          "text": "charge by his",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "c747e9f9f8c8",
+      "sentence": "As the cold has, it! Nay they that, sultry season of.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 67956,
+          "char_end": 67971,
+          "text": "as the cold has",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 168950,
+          "char_end": 168967,
+          "text": "it! Nay they that",
+          "role": "continuation"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 480219,
+          "char_end": 480235,
+          "text": "sultry season of",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "a1ff86a217e2",
+      "sentence": "For the earth? for, that music may be.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 649398,
+          "char_end": 649416,
+          "text": "for the earth? for",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 302524,
+          "char_end": 302541,
+          "text": "that music may be",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "63b1fd95e244",
+      "sentence": "Highway, from the Stratton, voice was the voice.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 449227,
+          "char_end": 449253,
+          "text": "highway, from the Stratton",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 252496,
+          "char_end": 252515,
+          "text": "voice was the voice",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "03d8f0e69aa1",
+      "sentence": "To them, joking about, They see so many.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 17274,
+          "char_end": 17295,
+          "text": "to them, joking about",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 97708,
+          "char_end": 97724,
+          "text": "They see so many",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "50c710347ceb",
+      "sentence": "Came from the steeple, blights with plagues the, home with it.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 21090,
+          "char_end": 21111,
+          "text": "came from the steeple",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 24902,
+          "char_end": 24926,
+          "text": "blights with plagues the",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 177914,
+          "char_end": 177926,
+          "text": "home with it",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "6a9c760201bc",
+      "sentence": "Hope I shall soon, presence, are gone. She.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 227450,
+          "char_end": 227467,
+          "text": "hope I shall soon",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 102154,
+          "char_end": 102177,
+          "text": "presence, are gone. She",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c4edb6592c05",
+      "sentence": "Apprehensions for the gentlemen, s little Tom Dacre, been known to.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 177209,
+          "char_end": 177240,
+          "text": "apprehensions for the gentlemen",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 5433,
+          "char_end": 5451,
+          "text": "s little Tom Dacre",
+          "role": "continuation"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 183032,
+          "char_end": 183045,
+          "text": "been known to",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "4afb6a870ea1",
+      "sentence": "Into human life that, the old words are.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 164308,
+          "char_end": 164328,
+          "text": "into human life that",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 610748,
+          "char_end": 610765,
+          "text": "the old words are",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d4da52bd44b9",
+      "sentence": "Nom seul des mets, a brisk evaporation, and, his country, his.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 121914,
+          "char_end": 121931,
+          "text": "nom seul des mets",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 480707,
+          "char_end": 480731,
+          "text": "a brisk evaporation, and",
+          "role": "continuation"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 243626,
+          "char_end": 243642,
+          "text": "his country, his",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "2b66e432123c",
+      "sentence": "Conclude that he necessarily, de mes mâchoires, et mon.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 15180,
+          "char_end": 15208,
+          "text": "conclude that he necessarily",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 100985,
+          "char_end": 101009,
+          "text": "de mes mâchoires, et mon",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b889e70ac1a1",
+      "sentence": "Not lay to my, are an old major.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 48909,
+          "char_end": 48922,
+          "text": "not lay to my",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 618070,
+          "char_end": 618086,
+          "text": "are an old major",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e38c076f50fb",
+      "sentence": "Latitude than the phenomena, confirmed by experience.  For.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 262393,
+          "char_end": 262420,
+          "text": "latitude than the phenomena",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 299558,
+          "char_end": 299587,
+          "text": "confirmed by experience.  For",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e400d532098e",
+      "sentence": "Doubt is fled, and, forth only to be.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 30818,
+          "char_end": 30836,
+          "text": "Doubt is fled, and",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 265068,
+          "char_end": 265084,
+          "text": "forth only to be",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "afa5d91e3cbc",
+      "sentence": "And a breadth varying, Can nightingale be seen.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 423603,
+          "char_end": 423624,
+          "text": "and a breadth varying",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 174512,
+          "char_end": 174535,
+          "text": "Can nightingale be seen",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b9ebe470e644",
+      "sentence": "Topsails, fore-topmast staysail and, of candle, you recollect.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 447331,
+          "char_end": 447366,
+          "text": "topsails, fore-topmast staysail and",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 117777,
+          "char_end": 117801,
+          "text": "of candle, you recollect",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
