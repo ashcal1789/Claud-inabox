@@ -1,0 +1,558 @@
+{
+  "run_id": "20261204_002333",
+  "run_date": "2026-12-04T00:23:33.336747+00:00Z",
+  "seed": 296870284,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "ef99c1c39843",
+      "sentence": "Which the two girls, sleep, but long before, le parti ne.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 62681,
+          "char_end": 62700,
+          "text": "which the two girls",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 29947,
+          "char_end": 29969,
+          "text": "sleep, but long before",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 133643,
+          "char_end": 133654,
+          "text": "le parti ne",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "54b8a5b08f70",
+      "sentence": "There is none but, was quite an event.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 386349,
+          "char_end": 386366,
+          "text": "there is none but",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 129286,
+          "char_end": 129304,
+          "text": "was quite an event",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f3009c5922d9",
+      "sentence": "See that the young, his growing idle and.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 294921,
+          "char_end": 294939,
+          "text": "see that the young",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 296264,
+          "char_end": 296284,
+          "text": "his growing idle and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "cbfdbc53a5a7",
+      "sentence": "Commands which they were, Mission with its belfries.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 64046,
+          "char_end": 64070,
+          "text": "commands which they were",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 869450,
+          "char_end": 869475,
+          "text": "Mission with its belfries",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "166d2b3599bd",
+      "sentence": "My house is destroyed, from the sea by.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 42690,
+          "char_end": 42711,
+          "text": "my house is destroyed",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 399478,
+          "char_end": 399493,
+          "text": "from the sea by",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b7543cd6e793",
+      "sentence": "Where I am used, count on the fruits.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 23710,
+          "char_end": 23725,
+          "text": "where I am used",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 146530,
+          "char_end": 146549,
+          "text": "count on the fruits",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c2fd1b9df16b",
+      "sentence": "To the shores and, own resources, and help.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 504169,
+          "char_end": 504186,
+          "text": "to the shores and",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 40047,
+          "char_end": 40070,
+          "text": "own resources, and help",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "15ae0b9f33c9",
+      "sentence": "The work as long, of men? And yet.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 168877,
+          "char_end": 168893,
+          "text": "the work as long",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 36426,
+          "char_end": 36441,
+          "text": "of men? And yet",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "de230591f29d",
+      "sentence": "A town and fortress, mind when sympathy rises.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 276962,
+          "char_end": 276981,
+          "text": "a town and fortress",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 220698,
+          "char_end": 220722,
+          "text": "mind when sympathy rises",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "71e8f2003093",
+      "sentence": "A judgment may be, the verses I send.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 103466,
+          "char_end": 103483,
+          "text": "a judgment may be",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 786208,
+          "char_end": 786225,
+          "text": "the verses I send",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "bf65fef26e4b",
+      "sentence": "Impulse to his favourite, it cannot flow in, they prefer to.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 3816,
+          "char_end": 3840,
+          "text": "impulse to his favourite",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 31988,
+          "char_end": 32005,
+          "text": "it cannot flow in",
+          "role": "continuation"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 34792,
+          "char_end": 34806,
+          "text": "they prefer to",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "40b702f1a6fc",
+      "sentence": "Sweep, then to leave, Nature rarer uses yellow.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 16418,
+          "char_end": 16438,
+          "text": "sweep, then to leave",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 97575,
+          "char_end": 97599,
+          "text": "Nature rarer uses yellow",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6dd823a78d20",
+      "sentence": "House was built on, no one else hears, which is chiefest.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 10847,
+          "char_end": 10865,
+          "text": "house was built on",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 125294,
+          "char_end": 125311,
+          "text": "no one else hears",
+          "role": "continuation"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 133235,
+          "char_end": 133252,
+          "text": "which is chiefest",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "b4cd44719910",
+      "sentence": "Observances quite different in, summer, and autumn. The.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 680760,
+          "char_end": 680790,
+          "text": "observances quite different in",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 174794,
+          "char_end": 174817,
+          "text": "summer, and autumn. The",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fb42ee3f1d80",
+      "sentence": "The black soldier had, That makes no show.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 405579,
+          "char_end": 405600,
+          "text": "the black soldier had",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 175249,
+          "char_end": 175267,
+          "text": "That makes no show",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "60430f38a87c",
+      "sentence": "Reason that I was, loaf,’ and so forth.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 39622,
+          "char_end": 39639,
+          "text": "reason that I was",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 71741,
+          "char_end": 71760,
+          "text": "loaf,’ and so forth",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "732066a62b05",
+      "sentence": "Needed a dozen pair, not walk so fast.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 175391,
+          "char_end": 175410,
+          "text": "needed a dozen pair",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 6485,
+          "char_end": 6501,
+          "text": "not walk so fast",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7f357d08d137",
+      "sentence": "Their work, and has, a week he had.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 43157,
+          "char_end": 43176,
+          "text": "their work, and has",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 787213,
+          "char_end": 787226,
+          "text": "a week he had",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b3c4aeb46549",
+      "sentence": "Pope who should be, seemed now to think.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 341322,
+          "char_end": 341340,
+          "text": "pope who should be",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 138005,
+          "char_end": 138024,
+          "text": "seemed now to think",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3d63fe3cfe4a",
+      "sentence": "By which things are, carry ashore; but with.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 47715,
+          "char_end": 47734,
+          "text": "by which things are",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 387201,
+          "char_end": 387223,
+          "text": "carry ashore; but with",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
