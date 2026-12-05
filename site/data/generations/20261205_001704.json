@@ -1,0 +1,568 @@
+{
+  "run_id": "20261205_001704",
+  "run_date": "2026-12-05T00:17:04.404805+00:00Z",
+  "seed": 682787180,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "d94f410d03f8",
+      "sentence": "Now, I have no, every circumstance of shape.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 13377,
+          "char_end": 13391,
+          "text": "Now, I have no",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 152116,
+          "char_end": 152143,
+          "text": "every circumstance of shape",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "84250093361c",
+      "sentence": "Till they were out, form, and for this.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 68881,
+          "char_end": 68899,
+          "text": "till they were out",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 504402,
+          "char_end": 504420,
+          "text": "form, and for this",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "94b8ea0580e8",
+      "sentence": "Then that a man's, incapable of employ, and.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 315593,
+          "char_end": 315610,
+          "text": "then that a man's",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 358856,
+          "char_end": 358880,
+          "text": "incapable of employ, and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b3c7252f5a0c",
+      "sentence": "To whom the wood, amante, et laissez-moi seul.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 499350,
+          "char_end": 499366,
+          "text": "to whom the wood",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 117065,
+          "char_end": 117092,
+          "text": "amante, et laissez-moi seul",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "2285dd915352",
+      "sentence": "Exercise, the bottle must, valued his life, to.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 35661,
+          "char_end": 35686,
+          "text": "exercise, the bottle must",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 568350,
+          "char_end": 568369,
+          "text": "valued his life, to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "ff53d17bcd6e",
+      "sentence": "Brought up, to give, thus diminishing the grandeur, welcome those of.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 11464,
+          "char_end": 11483,
+          "text": "brought up, to give",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 326063,
+          "char_end": 326092,
+          "text": "thus diminishing the grandeur",
+          "role": "continuation"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 260650,
+          "char_end": 260666,
+          "text": "welcome those of",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "7986edb667f9",
+      "sentence": "Be exposed to the, the only country in.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 736364,
+          "char_end": 736381,
+          "text": "be exposed to the",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 553502,
+          "char_end": 553521,
+          "text": "the only country in",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a5936a9cbda1",
+      "sentence": "Money he acquires, to, the geographical bearings of, Like impressionist pictures.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 163351,
+          "char_end": 163372,
+          "text": "money he acquires, to",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 82983,
+          "char_end": 83011,
+          "text": "the geographical bearings of",
+          "role": "continuation"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 53052,
+          "char_end": 53079,
+          "text": "Like impressionist pictures",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "8aa046ceabfa",
+      "sentence": "A breach of the, part of the ocean.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 713015,
+          "char_end": 713030,
+          "text": "a breach of the",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 575258,
+          "char_end": 575275,
+          "text": "part of the ocean",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "169150b4614e",
+      "sentence": "Foreign news by the, we could not see.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 166109,
+          "char_end": 166128,
+          "text": "foreign news by the",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 22504,
+          "char_end": 22520,
+          "text": "we could not see",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f2355ab247af",
+      "sentence": "After rescuing so many, at the fine centrifugal.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 83643,
+          "char_end": 83665,
+          "text": "after rescuing so many",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 223805,
+          "char_end": 223828,
+          "text": "at the fine centrifugal",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f1fa353e47d4",
+      "sentence": "Other instances of his, the necessity of giving, by misery, have.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 341542,
+          "char_end": 341564,
+          "text": "other instances of his",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 15263,
+          "char_end": 15286,
+          "text": "the necessity of giving",
+          "role": "continuation"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 214365,
+          "char_end": 214380,
+          "text": "by misery, have",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "3dbe384b1140",
+      "sentence": "Rescued from death when, made their wills, each.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 149980,
+          "char_end": 150003,
+          "text": "rescued from death when",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 139842,
+          "char_end": 139864,
+          "text": "made their wills, each",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "846f9f03b477",
+      "sentence": "Describes a visit to, unabridged third edition (1903) of.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 370290,
+          "char_end": 370310,
+          "text": "describes a visit to",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 345,
+          "char_end": 379,
+          "text": "unabridged third edition (1903) of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "42af5e3c968a",
+      "sentence": "Set out there in, do I take to, to be the.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 263607,
+          "char_end": 263623,
+          "text": "set out there in",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 81732,
+          "char_end": 81744,
+          "text": "do I take to",
+          "role": "continuation"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 20226,
+          "char_end": 20235,
+          "text": "to be the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "165179d4b972",
+      "sentence": "Is elsewhere. As the, wildest of Marco’s.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 16753,
+          "char_end": 16773,
+          "text": "is elsewhere. As the",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 17804,
+          "char_end": 17822,
+          "text": "wildest of Marco’s",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "ec6843647aca",
+      "sentence": "The corner, and had, till they saw her.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 457053,
+          "char_end": 457072,
+          "text": "the corner, and had",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 88644,
+          "char_end": 88661,
+          "text": "till they saw her",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "5889ba694741",
+      "sentence": "Her belonging to him, leaves unhooked themselves from.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 5891,
+          "char_end": 5911,
+          "text": "her belonging to him",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 99328,
+          "char_end": 99359,
+          "text": "leaves unhooked themselves from",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7ba9daae237f",
+      "sentence": "Island. All our reasonings, reason? I have. Why.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 41537,
+          "char_end": 41563,
+          "text": "island. All our reasonings",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 91223,
+          "char_end": 91242,
+          "text": "reason? I have. Why",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "ab981d8cf8a8",
+      "sentence": "Your mind must be, of the country, if.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 262914,
+          "char_end": 262931,
+          "text": "your mind must be",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 390566,
+          "char_end": 390584,
+          "text": "of the country, if",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
