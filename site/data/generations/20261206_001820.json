@@ -1,0 +1,638 @@
+{
+  "run_id": "20261206_001820",
+  "run_date": "2026-12-06T00:18:20.407562+00:00Z",
+  "seed": 1313197886,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "555272121ea1",
+      "sentence": "Cannot get the weapon, midnight streets I hear.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 145791,
+          "char_end": 145812,
+          "text": "cannot get the weapon",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 24799,
+          "char_end": 24822,
+          "text": "midnight streets I hear",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "352ff3d5b2a9",
+      "sentence": "The first pearl remained, and Hansel comforted his, becomes condensed into.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 569510,
+          "char_end": 569534,
+          "text": "the first pearl remained",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 153883,
+          "char_end": 153907,
+          "text": "and Hansel comforted his",
+          "role": "continuation"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 24567,
+          "char_end": 24589,
+          "text": "becomes condensed into",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "96b1dca051f0",
+      "sentence": "With the princess at, submit; but sickness, and, other words, he.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 434200,
+          "char_end": 434220,
+          "text": "with the princess at",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 63640,
+          "char_end": 63665,
+          "text": "submit; but sickness, and",
+          "role": "continuation"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 254648,
+          "char_end": 254663,
+          "text": "other words, he",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "424e581fc851",
+      "sentence": "Things strive to win, I returned to Winchester.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 434627,
+          "char_end": 434647,
+          "text": "things strive to win",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 567463,
+          "char_end": 567487,
+          "text": "I returned to Winchester",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0b812ff07d1e",
+      "sentence": "These animals, is a, passed. I often wish, all concur together.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 159606,
+          "char_end": 159625,
+          "text": "these animals, is a",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 714698,
+          "char_end": 714718,
+          "text": "passed. I often wish",
+          "role": "continuation"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 177946,
+          "char_end": 177965,
+          "text": "all concur together",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "1308aaca5cae",
+      "sentence": "And with false self-deceiving, must tell him all, that the apprehensions.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 29425,
+          "char_end": 29454,
+          "text": "And with false self-deceiving",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 104563,
+          "char_end": 104580,
+          "text": "must tell him all",
+          "role": "continuation"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 140743,
+          "char_end": 140765,
+          "text": "that the apprehensions",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "156b673d4d7e",
+      "sentence": "Contending with the pigs, Let festive glee th, says the second.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 81900,
+          "char_end": 81924,
+          "text": "contending with the pigs",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 5252,
+          "char_end": 5271,
+          "text": "Let festive glee th",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 278582,
+          "char_end": 278597,
+          "text": "says the second",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "03a438ac7d9e",
+      "sentence": "Life of misery these, suis né à Vérone, le fils du.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 262707,
+          "char_end": 262727,
+          "text": "life of misery these",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 49066,
+          "char_end": 49094,
+          "text": "suis né à Vérone, le fils du",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "481ffd77b2a7",
+      "sentence": "Such was his cunning, plus beau? ou le.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 120990,
+          "char_end": 121010,
+          "text": "Such was his cunning",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 130492,
+          "char_end": 130508,
+          "text": "plus beau? ou le",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "68dd6cd99545",
+      "sentence": "Be flogged for.  \"Have, corner behind the stove, farm. This lot.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 230284,
+          "char_end": 230306,
+          "text": "be flogged for.  \"Have",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 211221,
+          "char_end": 211244,
+          "text": "corner behind the stove",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 159169,
+          "char_end": 159183,
+          "text": "farm. This lot",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "34210768b7d5",
+      "sentence": "She heard a little, whereas a man-god of, I was saying.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 93371,
+          "char_end": 93389,
+          "text": "she heard a little",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 206509,
+          "char_end": 206529,
+          "text": "whereas a man-god of",
+          "role": "continuation"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 44729,
+          "char_end": 44741,
+          "text": "I was saying",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "273bca565b28",
+      "sentence": "Will be repaid me, in \"A Masque of.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 416930,
+          "char_end": 416947,
+          "text": "will be repaid me",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 6172,
+          "char_end": 6187,
+          "text": "in \"A Masque of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e103aaae5b59",
+      "sentence": "Had his one hour, By this time, my, But the enraged.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 417864,
+          "char_end": 417880,
+          "text": "had his one hour",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 94493,
+          "char_end": 94509,
+          "text": "By this time, my",
+          "role": "continuation"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 15828,
+          "char_end": 15843,
+          "text": "But the enraged",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "b516c3b056c6",
+      "sentence": "Mysterious for us to, For the ignorant man, able to discover.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 315282,
+          "char_end": 315302,
+          "text": "mysterious for us to",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 499581,
+          "char_end": 499601,
+          "text": "For the ignorant man",
+          "role": "continuation"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 644445,
+          "char_end": 644461,
+          "text": "able to discover",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "0cac96423693",
+      "sentence": "Selonc ce qu’il, do not require a, I welcome thee.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 30547,
+          "char_end": 30562,
+          "text": "selonc ce qu’il",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 189472,
+          "char_end": 189488,
+          "text": "do not require a",
+          "role": "continuation"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 654965,
+          "char_end": 654979,
+          "text": "I welcome thee",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "17e0fd010981",
+      "sentence": "Heat in the atmosphere, fair play, and no.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 190957,
+          "char_end": 190979,
+          "text": "heat in the atmosphere",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 520762,
+          "char_end": 520779,
+          "text": "fair play, and no",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "19e75e14746b",
+      "sentence": "See pp. 75–78). This seems, happened to me. O.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 352363,
+          "char_end": 352389,
+          "text": "see pp. 75–78). This seems",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 80941,
+          "char_end": 80958,
+          "text": "happened to me. O",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "bdcac5745150",
+      "sentence": "That, if the human, blood on to the, small bird’s.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 413440,
+          "char_end": 413458,
+          "text": "that, if the human",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 170397,
+          "char_end": 170412,
+          "text": "blood on to the",
+          "role": "continuation"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 13994,
+          "char_end": 14006,
+          "text": "small bird’s",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "fa0a71f40a73",
+      "sentence": "She was gone long, hence they named him.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 30313,
+          "char_end": 30330,
+          "text": "She was gone long",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 265066,
+          "char_end": 265086,
+          "text": "hence they named him",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "00cff41e41ce",
+      "sentence": "The 20th of November: After, through the officers, that.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 260762,
+          "char_end": 260789,
+          "text": "the 20th of November: After",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 169309,
+          "char_end": 169335,
+          "text": "through the officers, that",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
