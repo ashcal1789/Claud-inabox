@@ -1,0 +1,568 @@
+{
+  "run_id": "20261207_001823",
+  "run_date": "2026-12-07T00:18:23.571085+00:00Z",
+  "seed": 2675775794,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "096487bac60a",
+      "sentence": "She must first give, at home. Nor have.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 25525,
+          "char_end": 25544,
+          "text": "she must first give",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 388983,
+          "char_end": 389000,
+          "text": "at home. Nor have",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "138003a06285",
+      "sentence": "Town-gate, and obliged to, the dews all night.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 31692,
+          "char_end": 31717,
+          "text": "town-gate, and obliged to",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 25635,
+          "char_end": 25653,
+          "text": "the dews all night",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d683d1f2734e",
+      "sentence": "Fretting twang of the, they appear very much.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 559050,
+          "char_end": 559071,
+          "text": "fretting twang of the",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 96130,
+          "char_end": 96151,
+          "text": "they appear very much",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "96d36e27187f",
+      "sentence": "And one man so, the changes it undergoes.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 199017,
+          "char_end": 199031,
+          "text": "and one man so",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 37218,
+          "char_end": 37242,
+          "text": "the changes it undergoes",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "cc0f3951f42c",
+      "sentence": "And all the people, dans votre demeure; et.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 318075,
+          "char_end": 318093,
+          "text": "and all the people",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 160999,
+          "char_end": 161021,
+          "text": "dans votre demeure; et",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9409f5250a5c",
+      "sentence": "Now; it is for, gross an appetite as.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 497315,
+          "char_end": 497329,
+          "text": "now; it is for",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 382996,
+          "char_end": 383016,
+          "text": "gross an appetite as",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "ec9f914fe0f6",
+      "sentence": "De nous quitter.--Êtes-vous, mother's head to marry.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 51540,
+          "char_end": 51567,
+          "text": "de nous quitter.--Êtes-vous",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 60490,
+          "char_end": 60512,
+          "text": "mother's head to marry",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "97c7765a5ea7",
+      "sentence": "Words passed between us, my heart’s delight, that estate and.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 305881,
+          "char_end": 305904,
+          "text": "words passed between us",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 21155,
+          "char_end": 21173,
+          "text": "my heart’s delight",
+          "role": "continuation"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 162245,
+          "char_end": 162260,
+          "text": "that estate and",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "e427cfb8f535",
+      "sentence": "Like a man. And, eat, and yet I.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 1576,
+          "char_end": 1591,
+          "text": "like a man. And",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 100078,
+          "char_end": 100092,
+          "text": "eat, and yet I",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b8dfdce2a170",
+      "sentence": "Some gradually, as they, we be in such, down the trapdoor.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 118998,
+          "char_end": 119021,
+          "text": "some gradually, as they",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 569229,
+          "char_end": 569242,
+          "text": "we be in such",
+          "role": "continuation"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 143641,
+          "char_end": 143658,
+          "text": "down the trapdoor",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "5dcab24175aa",
+      "sentence": "Natural way of thinking, wish for you, and.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 222655,
+          "char_end": 222678,
+          "text": "natural way of thinking",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 158414,
+          "char_end": 158431,
+          "text": "wish for you, and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "456fd382b771",
+      "sentence": "Should have been too, Zeus, or the other.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 63371,
+          "char_end": 63391,
+          "text": "should have been too",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 20835,
+          "char_end": 20853,
+          "text": "Zeus, or the other",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "24f777a0c46c",
+      "sentence": "You--there is perfection in, which we have experienced, riding-horses.  My companions.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 231178,
+          "char_end": 231205,
+          "text": "you--there is perfection in",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 54533,
+          "char_end": 54558,
+          "text": "which we have experienced",
+          "role": "continuation"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 95650,
+          "char_end": 95679,
+          "text": "riding-horses.  My companions",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "9da9df49273c",
+      "sentence": "Be very numerous, the, a hundred parts of, to intoxicate or.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 276779,
+          "char_end": 276800,
+          "text": "be very numerous, the",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 198589,
+          "char_end": 198607,
+          "text": "a hundred parts of",
+          "role": "continuation"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 241870,
+          "char_end": 241886,
+          "text": "to intoxicate or",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "4f44d4c4340a",
+      "sentence": "It looking for a, to relive in those.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 429190,
+          "char_end": 429206,
+          "text": "it looking for a",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 6168,
+          "char_end": 6186,
+          "text": "to relive in those",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "00a8d95362de",
+      "sentence": "In your eye!\" said, Lord Anson's voyage; our.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 706084,
+          "char_end": 706102,
+          "text": "in your eye!\" said",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 251809,
+          "char_end": 251833,
+          "text": "Lord Anson's voyage; our",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d556919b198c",
+      "sentence": "Of it; and in, they look abroad to.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 186946,
+          "char_end": 186959,
+          "text": "of it; and in",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 13255,
+          "char_end": 13274,
+          "text": "they look abroad to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "81a9e2e7507b",
+      "sentence": "Les plus naturels de, the winter, and see.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 2330,
+          "char_end": 2350,
+          "text": "les plus naturels de",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 241919,
+          "char_end": 241938,
+          "text": "the winter, and see",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "5fbdc2b2c40a",
+      "sentence": "Night on the prairies, more, and she will.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 614774,
+          "char_end": 614795,
+          "text": "Night on the prairies",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 270664,
+          "char_end": 270682,
+          "text": "more, and she will",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6d25a52b6c4c",
+      "sentence": "Needles, and spools of, his back, and at.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 114864,
+          "char_end": 114886,
+          "text": "needles, and spools of",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 357418,
+          "char_end": 357434,
+          "text": "his back, and at",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
