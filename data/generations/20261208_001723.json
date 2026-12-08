@@ -1,0 +1,588 @@
+{
+  "run_id": "20261208_001723",
+  "run_date": "2026-12-08T00:17:23.344203+00:00Z",
+  "seed": 1105605373,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "b82d63acaa94",
+      "sentence": "Formed. In less than, can see it through.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 19931,
+          "char_end": 19951,
+          "text": "formed. In less than",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 207151,
+          "char_end": 207169,
+          "text": "can see it through",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "65a14222bb33",
+      "sentence": "De mon choix; je, he had forgotten the.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 81148,
+          "char_end": 81164,
+          "text": "de mon choix; je",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 373963,
+          "char_end": 373983,
+          "text": "he had forgotten the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "09d6e4f59be7",
+      "sentence": "The pike, a huge, of that month: and, the morning, we.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 215345,
+          "char_end": 215361,
+          "text": "the pike, a huge",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 437325,
+          "char_end": 437343,
+          "text": "of that month: and",
+          "role": "continuation"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 460621,
+          "char_end": 460636,
+          "text": "the morning, we",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "374454cbf67c",
+      "sentence": "She ought to have, was on this occasion.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 309200,
+          "char_end": 309217,
+          "text": "She ought to have",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 79385,
+          "char_end": 79405,
+          "text": "was on this occasion",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c2868b6e4945",
+      "sentence": "The guiding principle of, this creative power of.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 22729,
+          "char_end": 22753,
+          "text": "the guiding principle of",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 26694,
+          "char_end": 26716,
+          "text": "this creative power of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "990fa9c73d0c",
+      "sentence": "It is in the, a time on the, it hath been.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 160731,
+          "char_end": 160743,
+          "text": "It is in the",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 190858,
+          "char_end": 190871,
+          "text": "a time on the",
+          "role": "continuation"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 331149,
+          "char_end": 331161,
+          "text": "it hath been",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "02f350516abe",
+      "sentence": "Borders of Poland and, subsequently printed, and as.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 278068,
+          "char_end": 278089,
+          "text": "borders of Poland and",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 785795,
+          "char_end": 785823,
+          "text": "subsequently printed, and as",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3507a77f88e8",
+      "sentence": "You were throwing about, mind how he himself, you. You can't.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 15325,
+          "char_end": 15348,
+          "text": "you were throwing about",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 68352,
+          "char_end": 68371,
+          "text": "mind how he himself",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 110022,
+          "char_end": 110036,
+          "text": "you. You can't",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "31f519f589d6",
+      "sentence": "PAPER, TO PASS FOR, He is meek, and.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 232505,
+          "char_end": 232523,
+          "text": "PAPER, TO PASS FOR",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 3456,
+          "char_end": 3471,
+          "text": "He is meek, and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "73da4459a6cc",
+      "sentence": "And said: ‘Oh, you, much less expense to.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 156274,
+          "char_end": 156292,
+          "text": "and said: ‘Oh, you",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 115365,
+          "char_end": 115385,
+          "text": "much less expense to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a8ff5749be1d",
+      "sentence": "Itself, which also is, that it is essentially.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 48611,
+          "char_end": 48632,
+          "text": "itself, which also is",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 11080,
+          "char_end": 11102,
+          "text": "that it is essentially",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "876cbe34ffc3",
+      "sentence": "The more tender and, she negotiated with Mr.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 70642,
+          "char_end": 70661,
+          "text": "the more tender and",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 123716,
+          "char_end": 123738,
+          "text": "she negotiated with Mr",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "432ca9c21540",
+      "sentence": "Here [on the air-pump, cutting away of all, and a merry-faced.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 129512,
+          "char_end": 129533,
+          "text": "here [on the air-pump",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 18730,
+          "char_end": 18749,
+          "text": "cutting away of all",
+          "role": "continuation"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 487194,
+          "char_end": 487211,
+          "text": "and a merry-faced",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "f0e3dac02a4b",
+      "sentence": "Will be cheap in, same before, in my.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 532146,
+          "char_end": 532162,
+          "text": "will be cheap in",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 655556,
+          "char_end": 655574,
+          "text": "same before, in my",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d6553263946d",
+      "sentence": "The notes of woe, for the purpose of, of supreme power.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 19750,
+          "char_end": 19766,
+          "text": "the notes of woe",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 202762,
+          "char_end": 202780,
+          "text": "for the purpose of",
+          "role": "continuation"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 573689,
+          "char_end": 573705,
+          "text": "of supreme power",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "88e0f3a54d4f",
+      "sentence": "For each other; every, Pursuing winds that censure.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 164538,
+          "char_end": 164559,
+          "text": "for each other; every",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 105097,
+          "char_end": 105124,
+          "text": "Pursuing winds that censure",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "4473ffea5b8b",
+      "sentence": "Alive, and we will, of the limpid gray.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 499850,
+          "char_end": 499868,
+          "text": "alive, and we will",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 66296,
+          "char_end": 66314,
+          "text": "of the limpid gray",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fa0b5ef765e0",
+      "sentence": "Or public ostentation as, and flopped down flat, appertained, supposing, according.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 175934,
+          "char_end": 175958,
+          "text": "or public ostentation as",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 174146,
+          "char_end": 174167,
+          "text": "and flopped down flat",
+          "role": "continuation"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 763350,
+          "char_end": 763383,
+          "text": "appertained, supposing, according",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "b0b9bbaa1ead",
+      "sentence": "To Queen Charlotte's Sound, interest me. This also.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 434320,
+          "char_end": 434346,
+          "text": "to Queen Charlotte's Sound",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 287016,
+          "char_end": 287038,
+          "text": "interest me. This also",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6bff74d1db86",
+      "sentence": "The form of a, the mission of poets.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 434810,
+          "char_end": 434823,
+          "text": "the form of a",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 479081,
+          "char_end": 479101,
+          "text": "the mission of poets",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
