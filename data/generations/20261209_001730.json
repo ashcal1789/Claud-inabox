@@ -1,0 +1,578 @@
+{
+  "run_id": "20261209_001730",
+  "run_date": "2026-12-09T00:17:30.362061+00:00Z",
+  "seed": 2894333582,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "823081d97f8f",
+      "sentence": "Oracle opposed me. What, in the face, and.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 81708,
+          "char_end": 81731,
+          "text": "oracle opposed me. What",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 101282,
+          "char_end": 101298,
+          "text": "in the face, and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "4437e089bb8d",
+      "sentence": "Except in so far, chariot and four horses, he could wish.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 20609,
+          "char_end": 20625,
+          "text": "except in so far",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 266253,
+          "char_end": 266276,
+          "text": "chariot and four horses",
+          "role": "continuation"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 290378,
+          "char_end": 290391,
+          "text": "he could wish",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "0c0f0b5774af",
+      "sentence": "The miller, you must, hills and through cañons, to.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 200329,
+          "char_end": 200349,
+          "text": "the miller, you must",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 886908,
+          "char_end": 886936,
+          "text": "hills and through cañons, to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "062c97a9cd40",
+      "sentence": "How remarkable it is, then I must set.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 27014,
+          "char_end": 27034,
+          "text": "How remarkable it is",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 224808,
+          "char_end": 224823,
+          "text": "then I must set",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "bcdb8c85375a",
+      "sentence": "Have been eaten, and, and that like sensible.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 672218,
+          "char_end": 672238,
+          "text": "have been eaten, and",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 55760,
+          "char_end": 55782,
+          "text": "and that like sensible",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "54a46482a6c6",
+      "sentence": "Far from Bowley’s, those who ne'er succeed.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 72385,
+          "char_end": 72402,
+          "text": "far from Bowley’s",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 6297,
+          "char_end": 6320,
+          "text": "those who ne'er succeed",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "101130fb3d80",
+      "sentence": "Hide the peril. In, home, to present to, Crimea, whence a.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 14522,
+          "char_end": 14540,
+          "text": "hide the peril. In",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 159134,
+          "char_end": 159153,
+          "text": "home, to present to",
+          "role": "continuation"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 291503,
+          "char_end": 291519,
+          "text": "Crimea, whence a",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "268acaf7060f",
+      "sentence": "Bread was picked, and, as that of a.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 440809,
+          "char_end": 440830,
+          "text": "bread was picked, and",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 150410,
+          "char_end": 150422,
+          "text": "as that of a",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fbedf27c9b86",
+      "sentence": "Cette nuit noire est, comes such a subtile.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 163731,
+          "char_end": 163751,
+          "text": "cette nuit noire est",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 289256,
+          "char_end": 289276,
+          "text": "comes such a subtile",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6f56ef548cc0",
+      "sentence": "Convinced that it is, there is none but.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 141283,
+          "char_end": 141303,
+          "text": "convinced that it is",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 386349,
+          "char_end": 386366,
+          "text": "there is none but",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "bd0aaeb7ebe8",
+      "sentence": "A speech more eloquent, cut away.  The poor.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 4461,
+          "char_end": 4483,
+          "text": "a speech more eloquent",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 509747,
+          "char_end": 509766,
+          "text": "cut away.  The poor",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3235b4c02d37",
+      "sentence": "Nor this behooveth me, le clerc et les, and the May-tree.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 10917,
+          "char_end": 10938,
+          "text": "Nor this behooveth me",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 136858,
+          "char_end": 136873,
+          "text": "le clerc et les",
+          "role": "continuation"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 418833,
+          "char_end": 418849,
+          "text": "and the May-tree",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "32c37f1f15c7",
+      "sentence": "Tranche de boeuf, avec, case there is no.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 121373,
+          "char_end": 121395,
+          "text": "tranche de boeuf, avec",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 368372,
+          "char_end": 368388,
+          "text": "case there is no",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "4c4c8499178e",
+      "sentence": "Are made of that, alone, though little suspecting, yet, brother,\" says.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 149213,
+          "char_end": 149229,
+          "text": "are made of that",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 382836,
+          "char_end": 382867,
+          "text": "alone, though little suspecting",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 243838,
+          "char_end": 243857,
+          "text": "yet, brother,\" says",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "63d61f6a0856",
+      "sentence": "The false bride said, Sweet moans, sweeter smiles.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 100799,
+          "char_end": 100819,
+          "text": "the false bride said",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 8028,
+          "char_end": 8055,
+          "text": "Sweet moans, sweeter smiles",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "adcdfc72f524",
+      "sentence": "That I should have, themselves.  They swore they.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 527314,
+          "char_end": 527332,
+          "text": "that I should have",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 517645,
+          "char_end": 517673,
+          "text": "themselves.  They swore they",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c4dc6d75df73",
+      "sentence": "Behind, so that even, done its work--I toss.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 25608,
+          "char_end": 25628,
+          "text": "behind, so that even",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 150680,
+          "char_end": 150701,
+          "text": "done its work--I toss",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c3106454da6f",
+      "sentence": "Seaports are not favourable, Sweet babe, once like, yes,” said Gaspard.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 95367,
+          "char_end": 95394,
+          "text": "seaports are not favourable",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 8258,
+          "char_end": 8279,
+          "text": "Sweet babe, once like",
+          "role": "continuation"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 24486,
+          "char_end": 24504,
+          "text": "yes,” said Gaspard",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "42909c2c7ebc",
+      "sentence": "Court, in somewhat plainer, exemption from duties, to.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 48679,
+          "char_end": 48705,
+          "text": "court, in somewhat plainer",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 358955,
+          "char_end": 358980,
+          "text": "exemption from duties, to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "03a7f2fdd7ee",
+      "sentence": "Had a gentle gale, the perceptions are connected.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 88026,
+          "char_end": 88043,
+          "text": "had a gentle gale",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 297311,
+          "char_end": 297340,
+          "text": "the perceptions are connected",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
