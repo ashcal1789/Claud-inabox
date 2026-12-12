@@ -1,0 +1,598 @@
+{
+  "run_id": "20261212_002001",
+  "run_date": "2026-12-12T00:20:01.543466+00:00Z",
+  "seed": 816902679,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "72bb2230b35a",
+      "sentence": "Asperity sharpened against her, on board with us.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 226641,
+          "char_end": 226671,
+          "text": "asperity sharpened against her",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 660270,
+          "char_end": 660286,
+          "text": "on board with us",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "287201480fe6",
+      "sentence": "Themselves, some of their, Having given you that.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 66525,
+          "char_end": 66550,
+          "text": "themselves, some of their",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 128791,
+          "char_end": 128812,
+          "text": "Having given you that",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e82b6c210fea",
+      "sentence": "Which still seemed to, in a style that.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 568484,
+          "char_end": 568505,
+          "text": "which still seemed to",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 91757,
+          "char_end": 91772,
+          "text": "in a style that",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9c23083448c8",
+      "sentence": "Ever yet O days, But all emotions are, polie, lente à parler.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 407030,
+          "char_end": 407045,
+          "text": "ever yet O days",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 405215,
+          "char_end": 405235,
+          "text": "But all emotions are",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 70220,
+          "char_end": 70241,
+          "text": "polie, lente à parler",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "d970705fa297",
+      "sentence": "Thing they carried with, way I have told, in small herds.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 521259,
+          "char_end": 521282,
+          "text": "thing they carried with",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 8337,
+          "char_end": 8352,
+          "text": "way I have told",
+          "role": "continuation"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 113253,
+          "char_end": 113267,
+          "text": "in small herds",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "81e657e940ff",
+      "sentence": "William E. Baker. (_St. James, spirit of Socrates, but.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 188358,
+          "char_end": 188387,
+          "text": "William E. Baker. (_St. James",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 4261,
+          "char_end": 4284,
+          "text": "spirit of Socrates, but",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7957a0e9b988",
+      "sentence": "Flatter himself with a, Still, I would have.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 12180,
+          "char_end": 12202,
+          "text": "flatter himself with a",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 605757,
+          "char_end": 605776,
+          "text": "Still, I would have",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "2a832ca75e1d",
+      "sentence": "An apartment full of, end of all of, laid for supper.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 117966,
+          "char_end": 117986,
+          "text": "an apartment full of",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 101002,
+          "char_end": 101015,
+          "text": "end of all of",
+          "role": "continuation"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 249158,
+          "char_end": 249173,
+          "text": "laid for supper",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "21ef1d56bdff",
+      "sentence": "Wherefore of a man, was a commanding woman, remain in this.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 426952,
+          "char_end": 426970,
+          "text": "Wherefore of a man",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 730,
+          "char_end": 752,
+          "text": "was a commanding woman",
+          "role": "continuation"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 703670,
+          "char_end": 703684,
+          "text": "remain in this",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "8088467d1866",
+      "sentence": "There is a piece, tone in speaking of.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 206234,
+          "char_end": 206250,
+          "text": "There is a piece",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 9470,
+          "char_end": 9489,
+          "text": "tone in speaking of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "71a0d07d7a22",
+      "sentence": "To console them, to, by your unjust father.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 28673,
+          "char_end": 28692,
+          "text": "to console them, to",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 419023,
+          "char_end": 419044,
+          "text": "by your unjust father",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f70842be30b2",
+      "sentence": "Sure she would have, dying, -- it's too rouge, any attribute of.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 100338,
+          "char_end": 100357,
+          "text": "sure she would have",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 102923,
+          "char_end": 102947,
+          "text": "dying, -- it's too rouge",
+          "role": "continuation"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 49130,
+          "char_end": 49146,
+          "text": "any attribute of",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "9fd3ae45d016",
+      "sentence": "I could see a, child born of a.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 117708,
+          "char_end": 117721,
+          "text": "I could see a",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 305147,
+          "char_end": 305162,
+          "text": "child born of a",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "077768b41f0c",
+      "sentence": "Present time. Castles of, iron teeth if you.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 217574,
+          "char_end": 217598,
+          "text": "present time. Castles of",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 90988,
+          "char_end": 91005,
+          "text": "iron teeth if you",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b37f99fe16dd",
+      "sentence": "The naval ports, or, morning we searched for.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 359079,
+          "char_end": 359098,
+          "text": "the naval ports, or",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 393223,
+          "char_end": 393246,
+          "text": "morning we searched for",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "96b29b2f6bd1",
+      "sentence": "We passed the setting, should be led into.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 44516,
+          "char_end": 44537,
+          "text": "We passed the setting",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 131749,
+          "char_end": 131767,
+          "text": "should be led into",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "eda3c498d288",
+      "sentence": "And unavoidable sympathy partaking, to give stability and, for others of.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 263115,
+          "char_end": 263149,
+          "text": "and unavoidable sympathy partaking",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 76378,
+          "char_end": 76399,
+          "text": "to give stability and",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 43306,
+          "char_end": 43319,
+          "text": "for others of",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "7cbde6b28b40",
+      "sentence": "Is pulse of all, had been brought up, than the evil.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 636347,
+          "char_end": 636362,
+          "text": "is pulse of all",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 838941,
+          "char_end": 838960,
+          "text": "had been brought up",
+          "role": "continuation"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 601993,
+          "char_end": 602006,
+          "text": "than the evil",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "f4403a404d61",
+      "sentence": "I can tell where, dwarf was playing him.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 23699,
+          "char_end": 23715,
+          "text": "I can tell where",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 418123,
+          "char_end": 418144,
+          "text": "dwarf was playing him",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b9a54e9188be",
+      "sentence": "Her alive, with her, PROP. IV.  The idea.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 59433,
+          "char_end": 59452,
+          "text": "her alive, with her",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 88318,
+          "char_end": 88337,
+          "text": "PROP. IV.  The idea",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}

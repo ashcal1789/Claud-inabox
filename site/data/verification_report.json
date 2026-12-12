@@ -1,8 +1,8 @@
 {
-  "verified_at": "2026-12-11T00:20:09.394368+00:00Z",
-  "generation_files": 162,
-  "sentences_checked": 3240,
-  "fragments_checked": 7478,
+  "verified_at": "2026-12-12T00:20:02.687403+00:00Z",
+  "generation_files": 163,
+  "sentences_checked": 3260,
+  "fragments_checked": 7525,
   "total_failures": 0,
   "all_passed": true,
   "results": [
@@ -1461,6 +1461,15 @@
       "run_date": "2026-12-11T00:20:08.257112+00:00Z",
       "sentences_checked": 20,
       "fragments_checked": 48,
+      "failures": [],
+      "passed": true
+    },
+    {
+      "file": "20261212_002001.json",
+      "run_id": "20261212_002001",
+      "run_date": "2026-12-12T00:20:01.543466+00:00Z",
+      "sentences_checked": 20,
+      "fragments_checked": 47,
       "failures": [],
       "passed": true
     }
