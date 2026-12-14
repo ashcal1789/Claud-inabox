@@ -1,0 +1,618 @@
+{
+  "run_id": "20261214_002217",
+  "run_date": "2026-12-14T00:22:17.161422+00:00Z",
+  "seed": 1528175261,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "fa895741d82e",
+      "sentence": "In which there may, of weakness, marks of, nature of the.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 15950,
+          "char_end": 15968,
+          "text": "in which there may",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 24488,
+          "char_end": 24509,
+          "text": "of weakness, marks of",
+          "role": "continuation"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 182089,
+          "char_end": 182102,
+          "text": "nature of the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "a3a9f5321093",
+      "sentence": "Long time--\"all these, the wives are unfaithful.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 110020,
+          "char_end": 110041,
+          "text": "long time--\"all these",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 89099,
+          "char_end": 89123,
+          "text": "the wives are unfaithful",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7e0d7aa2b868",
+      "sentence": "It because if you, that they had discovered, Streets, and the.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 154990,
+          "char_end": 155007,
+          "text": "it because if you",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 295405,
+          "char_end": 295429,
+          "text": "that they had discovered",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 185107,
+          "char_end": 185123,
+          "text": "Streets, and the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "23860c3a4644",
+      "sentence": "A being in nature, king was dressed in, and puffed up.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 177559,
+          "char_end": 177576,
+          "text": "a being in nature",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 12007,
+          "char_end": 12026,
+          "text": "king was dressed in",
+          "role": "continuation"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 338981,
+          "char_end": 338994,
+          "text": "and puffed up",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "db5f0a392cbf",
+      "sentence": "Of blasphemy. From the, briars my joys and.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 43467,
+          "char_end": 43489,
+          "text": "of blasphemy. From the",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 23537,
+          "char_end": 23555,
+          "text": "briars my joys and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "ead300ea49a0",
+      "sentence": "Appearance was rather pretty, Kamehameha, the Charlemagne of, By just such.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 364757,
+          "char_end": 364785,
+          "text": "appearance was rather pretty",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 324826,
+          "char_end": 324856,
+          "text": "Kamehameha, the Charlemagne of",
+          "role": "continuation"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 6846,
+          "char_end": 6858,
+          "text": "By just such",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "43ce2eef1084",
+      "sentence": "Vu remuer ses lèvres de, into your fir groves.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 33634,
+          "char_end": 33657,
+          "text": "vu remuer ses lèvres de",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 39084,
+          "char_end": 39104,
+          "text": "into your fir groves",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9388a5d5d0bf",
+      "sentence": "No more vapours are, oily fat without nausea.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 221990,
+          "char_end": 222009,
+          "text": "no more vapours are",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 275533,
+          "char_end": 275556,
+          "text": "oily fat without nausea",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "91b727e0d353",
+      "sentence": "The Angel at Islington, quite close. There she, if it were.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 584394,
+          "char_end": 584416,
+          "text": "the Angel at Islington",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 102587,
+          "char_end": 102609,
+          "text": "quite close. There she",
+          "role": "continuation"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 112115,
+          "char_end": 112125,
+          "text": "if it were",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "b5efc8017eaf",
+      "sentence": "This is the house, any of his attributes, to some extent.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 270522,
+          "char_end": 270539,
+          "text": "This is the house",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 296526,
+          "char_end": 296547,
+          "text": "any of his attributes",
+          "role": "continuation"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 290415,
+          "char_end": 290429,
+          "text": "to some extent",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "a4f15859f3d6",
+      "sentence": "In the whole county, P.S. — The classic.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 151606,
+          "char_end": 151625,
+          "text": "in the whole county",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 372889,
+          "char_end": 372907,
+          "text": "P.S. — The classic",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "13342c2736c4",
+      "sentence": "Though we were within, led us to conjecture, us, for we.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 653553,
+          "char_end": 653574,
+          "text": "though we were within",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 572875,
+          "char_end": 572895,
+          "text": "led us to conjecture",
+          "role": "continuation"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 277303,
+          "char_end": 277313,
+          "text": "us, for we",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "2475583195b0",
+      "sentence": "We say that such, life seemed congealed at, William Henry Jackson.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 111094,
+          "char_end": 111110,
+          "text": "we say that such",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 65523,
+          "char_end": 65547,
+          "text": "life seemed congealed at",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 64175,
+          "char_end": 64196,
+          "text": "William Henry Jackson",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "98cf6e240046",
+      "sentence": "By the generals whom, their being made (secundum.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 55192,
+          "char_end": 55212,
+          "text": "by the generals whom",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 98931,
+          "char_end": 98957,
+          "text": "their being made (secundum",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "603fc320c5cf",
+      "sentence": "Circles that it takes, poodle had to run.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 309937,
+          "char_end": 309958,
+          "text": "circles that it takes",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 257108,
+          "char_end": 257125,
+          "text": "poodle had to run",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "38b97f7f67b7",
+      "sentence": "To Shanklin, which occasioned, river, the most considerable.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 37449,
+          "char_end": 37478,
+          "text": "to Shanklin, which occasioned",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 204604,
+          "char_end": 204632,
+          "text": "river, the most considerable",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f1e26ecec34c",
+      "sentence": "To the result. Here, brooding, with many wiles.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 159811,
+          "char_end": 159830,
+          "text": "to the result. Here",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 606085,
+          "char_end": 606110,
+          "text": "brooding, with many wiles",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b56d1cec228d",
+      "sentence": "Who independently plucked the, even with his life.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 63749,
+          "char_end": 63778,
+          "text": "who independently plucked the",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 568639,
+          "char_end": 568657,
+          "text": "even with his life",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "94ca2f1e09d4",
+      "sentence": "The detractors of the, walls or turn aside, Yaga, sitting in.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 77399,
+          "char_end": 77420,
+          "text": "the detractors of the",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 296253,
+          "char_end": 296272,
+          "text": "walls or turn aside",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 103469,
+          "char_end": 103485,
+          "text": "Yaga, sitting in",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "f0182271f92f",
+      "sentence": "Ai plus d'obligations qu'aucun, Tabooed things will be.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 59729,
+          "char_end": 59759,
+          "text": "ai plus d'obligations qu'aucun",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 725184,
+          "char_end": 725206,
+          "text": "Tabooed things will be",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
