@@ -1,0 +1,588 @@
+{
+  "run_id": "20261215_002036",
+  "run_date": "2026-12-15T00:20:36.938971+00:00Z",
+  "seed": 4147309488,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "c3ef16467e20",
+      "sentence": "And Pierre succumbed, prostrated, in red, and blue.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 28281,
+          "char_end": 28313,
+          "text": "and Pierre succumbed, prostrated",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 9333,
+          "char_end": 9349,
+          "text": "in red, and blue",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "14f19e91f116",
+      "sentence": "The thunder of a, merry work it was.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 10097,
+          "char_end": 10113,
+          "text": "the thunder of a",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 533072,
+          "char_end": 533089,
+          "text": "merry work it was",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c29005922067",
+      "sentence": "Then was Lucilla herself, of the mountain was.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 217417,
+          "char_end": 217441,
+          "text": "then was Lucilla herself",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 564687,
+          "char_end": 564706,
+          "text": "of the mountain was",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "55df9ae15369",
+      "sentence": "Gardener who was working, still the bells in, of things in.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 548190,
+          "char_end": 548214,
+          "text": "gardener who was working",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 126084,
+          "char_end": 126102,
+          "text": "still the bells in",
+          "role": "continuation"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 181918,
+          "char_end": 181930,
+          "text": "of things in",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "bf1c6a5cbd75",
+      "sentence": "So long as the, witnesses for rival religions, Come and lick.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 733906,
+          "char_end": 733920,
+          "text": "so long as the",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 334478,
+          "char_end": 334507,
+          "text": "witnesses for rival religions",
+          "role": "continuation"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 11841,
+          "char_end": 11854,
+          "text": "Come and lick",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "4f808fa65e9b",
+      "sentence": "Perceives his own infirmity, my own breath into.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 395315,
+          "char_end": 395342,
+          "text": "perceives his own infirmity",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 27491,
+          "char_end": 27509,
+          "text": "my own breath into",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "817477d0b81e",
+      "sentence": "Wire gauze, which will, man was brought out--a, for the wedding.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 47273,
+          "char_end": 47295,
+          "text": "wire gauze, which will",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 130240,
+          "char_end": 130262,
+          "text": "man was brought out--a",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 267525,
+          "char_end": 267540,
+          "text": "for the wedding",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "c4e84f6c09e4",
+      "sentence": "Event of purposes, are, I thought, a whip-lash, their ease in.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 129172,
+          "char_end": 129194,
+          "text": "event of purposes, are",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 94762,
+          "char_end": 94784,
+          "text": "I thought, a whip-lash",
+          "role": "continuation"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 275527,
+          "char_end": 275540,
+          "text": "their ease in",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "e58a936bbd31",
+      "sentence": "Contrivance of Nature, 46 (cf, running in general terms.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 324858,
+          "char_end": 324887,
+          "text": "contrivance of Nature, 46 (cf",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 241053,
+          "char_end": 241077,
+          "text": "running in general terms",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3de47948d2dd",
+      "sentence": "Have time to be, who had played or.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 303209,
+          "char_end": 303224,
+          "text": "have time to be",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 244894,
+          "char_end": 244911,
+          "text": "who had played or",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "5ac65cb6ac05",
+      "sentence": "Opinion, be an honour, and talking of Abbot.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 32616,
+          "char_end": 32637,
+          "text": "opinion, be an honour",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 456015,
+          "char_end": 456035,
+          "text": "and talking of Abbot",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e6c259ea2a97",
+      "sentence": "Of her father.  His, abroad; day or night, therefore they pray.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 415902,
+          "char_end": 415921,
+          "text": "of her father.  His",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 71615,
+          "char_end": 71635,
+          "text": "abroad; day or night",
+          "role": "continuation"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 224332,
+          "char_end": 224351,
+          "text": "therefore they pray",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "b1eb47a5cbf2",
+      "sentence": "The state applicable to, to report on the.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 178281,
+          "char_end": 178304,
+          "text": "the state applicable to",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 59531,
+          "char_end": 59547,
+          "text": "to report on the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c713cdc435c4",
+      "sentence": "Succumbed, prostrated; while Gaspard, bald head, kneel down.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 28292,
+          "char_end": 28328,
+          "text": "succumbed, prostrated; while Gaspard",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 52955,
+          "char_end": 52976,
+          "text": "bald head, kneel down",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "be877be5e713",
+      "sentence": "Elle bien plus délabrée qu'elle, he sprinkles a little.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 43499,
+          "char_end": 43530,
+          "text": "elle bien plus délabrée qu'elle",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 190355,
+          "char_end": 190376,
+          "text": "he sprinkles a little",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3f56bebcbfd7",
+      "sentence": "Strained our eyes into, family proceeded to Sicily, or time present.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 35544,
+          "char_end": 35566,
+          "text": "strained our eyes into",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 110523,
+          "char_end": 110549,
+          "text": "family proceeded to Sicily",
+          "role": "continuation"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 160588,
+          "char_end": 160603,
+          "text": "or time present",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "45a69f768546",
+      "sentence": "Emily Dickinson scrutinized everything, and the captain, to.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 53549,
+          "char_end": 53587,
+          "text": "Emily Dickinson scrutinized everything",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 14078,
+          "char_end": 14097,
+          "text": "and the captain, to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "4f4ffd548f1c",
+      "sentence": "Worse things look for, the law unto himself.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 106174,
+          "char_end": 106195,
+          "text": "worse things look for",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 9054,
+          "char_end": 9074,
+          "text": "the law unto himself",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6b6521e57c71",
+      "sentence": "Water of the sea, in response to the.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 22650,
+          "char_end": 22666,
+          "text": "water of the sea",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 122856,
+          "char_end": 122874,
+          "text": "in response to the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d7e95e533a48",
+      "sentence": "He would like to, up to the nearest.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 15512,
+          "char_end": 15528,
+          "text": "He would like to",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 421449,
+          "char_end": 421466,
+          "text": "up to the nearest",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
