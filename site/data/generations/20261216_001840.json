@@ -1,0 +1,568 @@
+{
+  "run_id": "20261216_001840",
+  "run_date": "2026-12-16T00:18:40.655447+00:00Z",
+  "seed": 3424061357,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "b7d248b60dc7",
+      "sentence": "A person stroked her, d look forth--the same, skin was as.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 477450,
+          "char_end": 477470,
+          "text": "a person stroked her",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 653123,
+          "char_end": 653145,
+          "text": "d look forth--the same",
+          "role": "continuation"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 240949,
+          "char_end": 240960,
+          "text": "skin was as",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "a71863967be5",
+      "sentence": "A negro-cook to a, what have you for.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 522653,
+          "char_end": 522670,
+          "text": "a negro-cook to a",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 225394,
+          "char_end": 225411,
+          "text": "what have you for",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fe4bb112960c",
+      "sentence": "That my poor dog, bent and decrepit air.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 440646,
+          "char_end": 440662,
+          "text": "that my poor dog",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 33737,
+          "char_end": 33758,
+          "text": "bent and decrepit air",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "1509dd850e53",
+      "sentence": "The number of both, de court, afin de.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 634472,
+          "char_end": 634490,
+          "text": "the number of both",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 89110,
+          "char_end": 89127,
+          "text": "de court, afin de",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "329eee094a27",
+      "sentence": "Be foreclosed. The old, hardly daring to believe.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 81015,
+          "char_end": 81037,
+          "text": "be foreclosed. The old",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 3268,
+          "char_end": 3292,
+          "text": "hardly daring to believe",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c27a4f9fe98d",
+      "sentence": "And discreetly. Now in, That bore another rose, labour of men.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 326453,
+          "char_end": 326475,
+          "text": "and discreetly. Now in",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 80723,
+          "char_end": 80745,
+          "text": "That bore another rose",
+          "role": "continuation"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 134910,
+          "char_end": 134923,
+          "text": "labour of men",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "fb610b6e1941",
+      "sentence": "Were very low in, both men and women.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 347898,
+          "char_end": 347914,
+          "text": "were very low in",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 416872,
+          "char_end": 416890,
+          "text": "both men and women",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c5a39323e0ce",
+      "sentence": "Very heavy thing for, sure it was the.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 135857,
+          "char_end": 135877,
+          "text": "very heavy thing for",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 196158,
+          "char_end": 196173,
+          "text": "sure it was the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d16fe728ed6b",
+      "sentence": "Smiles on the night, government, if he should.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 10188,
+          "char_end": 10207,
+          "text": "smiles on the night",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 563935,
+          "char_end": 563959,
+          "text": "government, if he should",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0d6cb64f97f6",
+      "sentence": "Is taken, and the, the halyards, we struck.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 293417,
+          "char_end": 293434,
+          "text": "is taken, and the",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 726021,
+          "char_end": 726044,
+          "text": "the halyards, we struck",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "650ead5bf420",
+      "sentence": "Continually; but it was, pale, through the lonely.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 8093,
+          "char_end": 8116,
+          "text": "continually; but it was",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 6981,
+          "char_end": 7005,
+          "text": "pale, through the lonely",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "5bd71eefe508",
+      "sentence": "Riddle, thinking to try, Around the idea of, the old merchant.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 50535,
+          "char_end": 50558,
+          "text": "riddle, thinking to try",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 5234,
+          "char_end": 5252,
+          "text": "Around the idea of",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 27323,
+          "char_end": 27339,
+          "text": "the old merchant",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "dc8595d35a48",
+      "sentence": "Ten degrees further south, one else could have.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 221625,
+          "char_end": 221650,
+          "text": "ten degrees further south",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 343970,
+          "char_end": 343989,
+          "text": "one else could have",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0c50dd8c93b0",
+      "sentence": "Sure to take up, that beat her in.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 183107,
+          "char_end": 183122,
+          "text": "sure to take up",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 99832,
+          "char_end": 99848,
+          "text": "that beat her in",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3939f52b831c",
+      "sentence": "The true worth of, became a little child, Q.E.D.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 143296,
+          "char_end": 143313,
+          "text": "the true worth of",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 3487,
+          "char_end": 3508,
+          "text": "became a little child",
+          "role": "continuation"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 336138,
+          "char_end": 336143,
+          "text": "Q.E.D",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "e87a3b2e54d4",
+      "sentence": "Are sprouted. In the, countenances; are friendly and.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 346290,
+          "char_end": 346310,
+          "text": "are sprouted. In the",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 533213,
+          "char_end": 533243,
+          "text": "countenances; are friendly and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "8b97701ec2e6",
+      "sentence": "Been the waning lamp, did not mean to.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 68764,
+          "char_end": 68784,
+          "text": "been the waning lamp",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 85053,
+          "char_end": 85068,
+          "text": "did not mean to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d50575a26a3d",
+      "sentence": "Among the vulgar the, it cannot flow in.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 321196,
+          "char_end": 321216,
+          "text": "among the vulgar the",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 31988,
+          "char_end": 32005,
+          "text": "it cannot flow in",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a6c6746ac151",
+      "sentence": "Stood looking on for, of the next two.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 23618,
+          "char_end": 23638,
+          "text": "stood looking on for",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 720929,
+          "char_end": 720944,
+          "text": "of the next two",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "1add624960de",
+      "sentence": "Time and place, conceive, incredible, what shall we.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 83805,
+          "char_end": 83829,
+          "text": "time and place, conceive",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 380647,
+          "char_end": 380672,
+          "text": "incredible, what shall we",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
