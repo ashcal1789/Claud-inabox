@@ -1,0 +1,598 @@
+{
+  "run_id": "20261218_001530",
+  "run_date": "2026-12-18T00:15:30.478807+00:00Z",
+  "seed": 674462705,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "d9aaf0b854c8",
+      "sentence": "Very gradually. He must, her on board ship.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 25876,
+          "char_end": 25899,
+          "text": "very gradually. He must",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 64049,
+          "char_end": 64066,
+          "text": "her on board ship",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b944ff5e787b",
+      "sentence": "Baby tearing after him, ami dans ma maison.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 154969,
+          "char_end": 154991,
+          "text": "baby tearing after him",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 119214,
+          "char_end": 119232,
+          "text": "ami dans ma maison",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "cb31b4e7f61f",
+      "sentence": "Mind presently and set, but I have seen.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 196672,
+          "char_end": 196694,
+          "text": "mind presently and set",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 52690,
+          "char_end": 52705,
+          "text": "but I have seen",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f08258fb0f31",
+      "sentence": "They waited in silence, to have sensation, it.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 488118,
+          "char_end": 488140,
+          "text": "They waited in silence",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 499668,
+          "char_end": 499689,
+          "text": "to have sensation, it",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "af204ca0cd14",
+      "sentence": "Enjoy the fruit of, shearing off the wings.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 146098,
+          "char_end": 146116,
+          "text": "enjoy the fruit of",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 66595,
+          "char_end": 66617,
+          "text": "shearing off the wings",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9e19d951b784",
+      "sentence": "Hesitating as to his, but very few islands.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 501841,
+          "char_end": 501861,
+          "text": "hesitating as to his",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 143168,
+          "char_end": 143188,
+          "text": "but very few islands",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "bf35ee36be86",
+      "sentence": "Pale virgin shrouded in, arises when we apply.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 22776,
+          "char_end": 22799,
+          "text": "pale virgin shrouded in",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 149564,
+          "char_end": 149584,
+          "text": "arises when we apply",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "5d44bd8acc01",
+      "sentence": "Should be men specially, worst sides upwards as.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 349985,
+          "char_end": 350008,
+          "text": "should be men specially",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 215795,
+          "char_end": 215817,
+          "text": "worst sides upwards as",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "dc8f89069c84",
+      "sentence": "Boat. He went up, granitic rocks of Banda.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 185681,
+          "char_end": 185697,
+          "text": "boat. He went up",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 363482,
+          "char_end": 363505,
+          "text": "granitic rocks of Banda",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "09d64040b33f",
+      "sentence": "It boil as if, et moi je suis, only be persuaded.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 66150,
+          "char_end": 66163,
+          "text": "it boil as if",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 78804,
+          "char_end": 78818,
+          "text": "et moi je suis",
+          "role": "continuation"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 380757,
+          "char_end": 380774,
+          "text": "only be persuaded",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "072707b81c3a",
+      "sentence": "What ails you, dear, Must seek the neighboring, those who were.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 117896,
+          "char_end": 117915,
+          "text": "What ails you, dear",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 139011,
+          "char_end": 139036,
+          "text": "Must seek the neighboring",
+          "role": "continuation"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 42313,
+          "char_end": 42327,
+          "text": "those who were",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "707567ab8391",
+      "sentence": "To have said goodbye, thought, there were high.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 316149,
+          "char_end": 316169,
+          "text": "to have said goodbye",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 285143,
+          "char_end": 285167,
+          "text": "thought, there were high",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f4ac7e0d9167",
+      "sentence": "The alert and heroic, her son and his.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 188529,
+          "char_end": 188549,
+          "text": "the alert and heroic",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 402216,
+          "char_end": 402231,
+          "text": "her son and his",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7ae6a2a7af9a",
+      "sentence": "Little apparatus of two, eats me night and.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 131630,
+          "char_end": 131653,
+          "text": "little apparatus of two",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 127874,
+          "char_end": 127891,
+          "text": "eats me night and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "94244e5f70e3",
+      "sentence": "They at once seized, roots of all that.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 167137,
+          "char_end": 167156,
+          "text": "They at once seized",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 67839,
+          "char_end": 67856,
+          "text": "roots of all that",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f03cffd29a61",
+      "sentence": "A most ridiculous and, or that in which, lunged her head.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 67169,
+          "char_end": 67190,
+          "text": "a most ridiculous and",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 54901,
+          "char_end": 54917,
+          "text": "or that in which",
+          "role": "continuation"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 40197,
+          "char_end": 40212,
+          "text": "lunged her head",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "569e14b2677e",
+      "sentence": "Escape till we landed, be mentioned.  One of, suddenly blots the.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 259687,
+          "char_end": 259708,
+          "text": "escape till we landed",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 299712,
+          "char_end": 299733,
+          "text": "be mentioned.  One of",
+          "role": "continuation"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 18492,
+          "char_end": 18510,
+          "text": "suddenly blots the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "73fd8924472b",
+      "sentence": "Young men will flock, Brown, have borne witness, goldsmith. ‘Only sing.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 75855,
+          "char_end": 75875,
+          "text": "young men will flock",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 787404,
+          "char_end": 787429,
+          "text": "Brown, have borne witness",
+          "role": "continuation"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 318492,
+          "char_end": 318513,
+          "text": "goldsmith. ‘Only sing",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "b15d6ccd06cc",
+      "sentence": "That is born for, be hurt? For thou, some wilder and.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 30185,
+          "char_end": 30201,
+          "text": "that is born for",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 141428,
+          "char_end": 141445,
+          "text": "be hurt? For thou",
+          "role": "continuation"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 555204,
+          "char_end": 555219,
+          "text": "some wilder and",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "3a65ba04cba5",
+      "sentence": "Lord Canning’s offer, flatterers and parasites (whose, in a tumbler.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 103973,
+          "char_end": 103993,
+          "text": "Lord Canning’s offer",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 398816,
+          "char_end": 398847,
+          "text": "flatterers and parasites (whose",
+          "role": "continuation"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 381587,
+          "char_end": 381599,
+          "text": "in a tumbler",
+          "role": "closing"
+        }
+      ]
+    }
+  ]
+}
