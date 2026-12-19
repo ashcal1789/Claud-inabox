@@ -1,0 +1,598 @@
+{
+  "run_id": "20261219_001444",
+  "run_date": "2026-12-19T00:14:44.043864+00:00Z",
+  "seed": 4232536498,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "391559cbd742",
+      "sentence": "Queen Elizabeth's Latin exercises, Chuesday?' More to try.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 687691,
+          "char_end": 687724,
+          "text": "Queen Elizabeth's Latin exercises",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 155100,
+          "char_end": 155122,
+          "text": "Chuesday?' More to try",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f8b485877ff5",
+      "sentence": "A witticism, risked several, much bread as could, to keep any.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 6338,
+          "char_end": 6365,
+          "text": "a witticism, risked several",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 81614,
+          "char_end": 81633,
+          "text": "much bread as could",
+          "role": "continuation"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 335177,
+          "char_end": 335188,
+          "text": "to keep any",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "5eafb4e92083",
+      "sentence": "Finished his work in, wandering way of life.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 46443,
+          "char_end": 46463,
+          "text": "finished his work in",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 448559,
+          "char_end": 448580,
+          "text": "wandering way of life",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "66f7f1a275da",
+      "sentence": "Flew away with it, a pilgrimage to the, to make one.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 338354,
+          "char_end": 338371,
+          "text": "flew away with it",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 761676,
+          "char_end": 761695,
+          "text": "a pilgrimage to the",
+          "role": "continuation"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 218264,
+          "char_end": 218275,
+          "text": "to make one",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "0b1504f966c7",
+      "sentence": "For transport it be, cannot be forced: yea.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 78777,
+          "char_end": 78796,
+          "text": "For transport it be",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 230730,
+          "char_end": 230751,
+          "text": "cannot be forced: yea",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "66769027fe7b",
+      "sentence": "I making an unfair, raising the hymn generally.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 28605,
+          "char_end": 28623,
+          "text": "I making an unfair",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 122787,
+          "char_end": 122813,
+          "text": "raising the hymn generally",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b5cb4821c58a",
+      "sentence": "That it was mine, new divinities of his, RUDDER in the.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 26330,
+          "char_end": 26346,
+          "text": "that it was mine",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 43777,
+          "char_end": 43798,
+          "text": "new divinities of his",
+          "role": "continuation"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 245503,
+          "char_end": 245516,
+          "text": "RUDDER in the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "f5763e1735da",
+      "sentence": "Was that of Dodona, utterance, in which they.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 518101,
+          "char_end": 518119,
+          "text": "was that of Dodona",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 180211,
+          "char_end": 180235,
+          "text": "utterance, in which they",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "5051c1e63626",
+      "sentence": "Now; and if so, person who has never.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 63073,
+          "char_end": 63087,
+          "text": "now; and if so",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 141554,
+          "char_end": 141574,
+          "text": "person who has never",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fd3d71bb4e18",
+      "sentence": "Matter of the internal, says the witch baby, they preferred it.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 36036,
+          "char_end": 36058,
+          "text": "matter of the internal",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 157275,
+          "char_end": 157294,
+          "text": "says the witch baby",
+          "role": "continuation"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 10593,
+          "char_end": 10610,
+          "text": "they preferred it",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "d785c17a76b2",
+      "sentence": "Tree, surrounded with stone, in the cool of.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 19009,
+          "char_end": 19036,
+          "text": "tree, surrounded with stone",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 335163,
+          "char_end": 335177,
+          "text": "in the cool of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "268d5e800ea3",
+      "sentence": "The symbol of a, water in the glass, jamais.--Accordez toujours.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 20175,
+          "char_end": 20190,
+          "text": "The symbol of a",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 218666,
+          "char_end": 218684,
+          "text": "water in the glass",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 81658,
+          "char_end": 81684,
+          "text": "jamais.--Accordez toujours",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "78b54e860c1c",
+      "sentence": "My words are weapons, reine était elle-même versée dans les.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 445922,
+          "char_end": 445942,
+          "text": "my words are weapons",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 61078,
+          "char_end": 61115,
+          "text": "reine était elle-même versée dans les",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c538bbdb477d",
+      "sentence": "Appear to the senses, two-thirds of an inch.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 114429,
+          "char_end": 114449,
+          "text": "appear to the senses",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 136292,
+          "char_end": 136313,
+          "text": "two-thirds of an inch",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d55f420d5e23",
+      "sentence": "Till at last they, to my breast. Then.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 268314,
+          "char_end": 268331,
+          "text": "till at last they",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 38692,
+          "char_end": 38710,
+          "text": "to my breast. Then",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0f7cce067058",
+      "sentence": "At dinner and had, on the vapor as.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 262356,
+          "char_end": 262373,
+          "text": "at dinner and had",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 223972,
+          "char_end": 223987,
+          "text": "on the vapor as",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a8e7a2df4498",
+      "sentence": "I could not approach, But in the main, to do would.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 203373,
+          "char_end": 203393,
+          "text": "I could not approach",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 1277,
+          "char_end": 1292,
+          "text": "But in the main",
+          "role": "continuation"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 18262,
+          "char_end": 18273,
+          "text": "to do would",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "70420c28ec6c",
+      "sentence": "Smallest \"robe\" will fit, in the first week.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 106262,
+          "char_end": 106286,
+          "text": "smallest \"robe\" will fit",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 356568,
+          "char_end": 356585,
+          "text": "in the first week",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "4e9db48d3e23",
+      "sentence": "Round, listening to the, will help you,’ and.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 487664,
+          "char_end": 487687,
+          "text": "round, listening to the",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 514449,
+          "char_end": 514468,
+          "text": "will help you,’ and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "30106bbddda7",
+      "sentence": "Shepherd, and he tells, Waves o’er heaven, the pathos of.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 23464,
+          "char_end": 23486,
+          "text": "shepherd, and he tells",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 27964,
+          "char_end": 27981,
+          "text": "Waves o’er heaven",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 23250,
+          "char_end": 23263,
+          "text": "the pathos of",
+          "role": "closing"
+        }
+      ]
+    }
+  ]
+}
