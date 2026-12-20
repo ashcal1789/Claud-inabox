@@ -1,0 +1,558 @@
+{
+  "run_id": "20261220_001550",
+  "run_date": "2026-12-20T00:15:50.391349+00:00Z",
+  "seed": 508565144,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "8d0d0119e325",
+      "sentence": "You paid the fee, this hand that clinched.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 167734,
+          "char_end": 167750,
+          "text": "you paid the fee",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 601909,
+          "char_end": 601932,
+          "text": "this hand that clinched",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7fafa9dffb98",
+      "sentence": "Taste, though on a, not suit the context.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 239003,
+          "char_end": 239021,
+          "text": "taste, though on a",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 464070,
+          "char_end": 464090,
+          "text": "not suit the context",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7ca1f3468955",
+      "sentence": "Remember my own foolish, had received respecting the.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 300719,
+          "char_end": 300742,
+          "text": "remember my own foolish",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 204722,
+          "char_end": 204749,
+          "text": "had received respecting the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0eeb7e3301b9",
+      "sentence": "Month; for the report, be grieved and afflicted.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 272459,
+          "char_end": 272480,
+          "text": "month; for the report",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 305187,
+          "char_end": 305211,
+          "text": "be grieved and afflicted",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "ad2feaabf659",
+      "sentence": "And then went to, and an absence of.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 65170,
+          "char_end": 65186,
+          "text": "and then went to",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 389838,
+          "char_end": 389855,
+          "text": "and an absence of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "53faff50ac92",
+      "sentence": "Heavier: a pint of, of stones,\" so forcibly.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 125966,
+          "char_end": 125984,
+          "text": "heavier: a pint of",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 464396,
+          "char_end": 464419,
+          "text": "of stones,\" so forcibly",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "ed493c811da5",
+      "sentence": "Where such a conception, girl, during the same.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 119963,
+          "char_end": 119986,
+          "text": "Where such a conception",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 98227,
+          "char_end": 98248,
+          "text": "girl, during the same",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a937ced9d616",
+      "sentence": "And perch; wild men, the water, disfigured, retaining.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 495649,
+          "char_end": 495668,
+          "text": "and perch; wild men",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 44751,
+          "char_end": 44783,
+          "text": "the water, disfigured, retaining",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3d3704a0a9e4",
+      "sentence": "In voluntary actions of, for once again the.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 171071,
+          "char_end": 171094,
+          "text": "in voluntary actions of",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 132964,
+          "char_end": 132982,
+          "text": "for once again the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "80b01574fe44",
+      "sentence": "Of closing the slightest, replied he, \"do you.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 185857,
+          "char_end": 185881,
+          "text": "of closing the slightest",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 163865,
+          "char_end": 163884,
+          "text": "replied he, \"do you",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d3edd9b0dac1",
+      "sentence": "Your feelings may be, slaves of the strongest.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 84084,
+          "char_end": 84104,
+          "text": "your feelings may be",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 99403,
+          "char_end": 99426,
+          "text": "slaves of the strongest",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "26fb677fe708",
+      "sentence": "Nose terminated in a, the first fair wind, gain the purple.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 224542,
+          "char_end": 224562,
+          "text": "nose terminated in a",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 286528,
+          "char_end": 286547,
+          "text": "the first fair wind",
+          "role": "continuation"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 28167,
+          "char_end": 28182,
+          "text": "gain the purple",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "6aeb24fd21f7",
+      "sentence": "My brother, Prof. S, is soon destroyed by.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 78927,
+          "char_end": 78946,
+          "text": "my brother, Prof. S",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 293351,
+          "char_end": 293371,
+          "text": "is soon destroyed by",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0cc7e0f965c5",
+      "sentence": "Pitying, I dropped a, ever, as beautiful as, avec une contusion.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 13310,
+          "char_end": 13330,
+          "text": "Pitying, I dropped a",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 31772,
+          "char_end": 31793,
+          "text": "ever, as beautiful as",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 63495,
+          "char_end": 63513,
+          "text": "avec une contusion",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "45a14dc82c6f",
+      "sentence": "To be. And you, like the popes of.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 123133,
+          "char_end": 123147,
+          "text": "to be. And you",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 43320,
+          "char_end": 43337,
+          "text": "like the popes of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "2922b5a2c915",
+      "sentence": "To drink, they will, those men that now.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 414679,
+          "char_end": 414698,
+          "text": "to drink, they will",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 335787,
+          "char_end": 335805,
+          "text": "those men that now",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "ba48d36142a6",
+      "sentence": "By a local insurrection, rest of them. For.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 111821,
+          "char_end": 111844,
+          "text": "by a local insurrection",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 50713,
+          "char_end": 50730,
+          "text": "rest of them. For",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d827b7e480ef",
+      "sentence": "Telling her that he, preparations only now completed, reason to give.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 22000,
+          "char_end": 22019,
+          "text": "telling her that he",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 624277,
+          "char_end": 624308,
+          "text": "preparations only now completed",
+          "role": "continuation"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 68554,
+          "char_end": 68568,
+          "text": "reason to give",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "6c8fcf539c52",
+      "sentence": "More friends, who staid, only be persuaded that.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 395751,
+          "char_end": 395774,
+          "text": "more friends, who staid",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 380757,
+          "char_end": 380779,
+          "text": "only be persuaded that",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f0c811028121",
+      "sentence": "Was compelled to travel, very rough, but it.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 260489,
+          "char_end": 260512,
+          "text": "was compelled to travel",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 169821,
+          "char_end": 169839,
+          "text": "very rough, but it",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
