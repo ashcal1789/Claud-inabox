@@ -1,0 +1,578 @@
+{
+  "run_id": "20261221_001622",
+  "run_date": "2026-12-21T00:16:22.671422+00:00Z",
+  "seed": 3433363368,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "1f67f6135408",
+      "sentence": "Been said in the, until I read the.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 292378,
+          "char_end": 292394,
+          "text": "been said in the",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 42274,
+          "char_end": 42290,
+          "text": "until I read the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6f4d9fc4fadd",
+      "sentence": "For they were sure, de ses études ou des.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 82511,
+          "char_end": 82529,
+          "text": "for they were sure",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 80832,
+          "char_end": 80852,
+          "text": "de ses études ou des",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f273c0670cc5",
+      "sentence": "These two heads will, other remains of their.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 381247,
+          "char_end": 381267,
+          "text": "these two heads will",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 653187,
+          "char_end": 653209,
+          "text": "other remains of their",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "27d3cc5e726e",
+      "sentence": "Middle of March, and, bathe the memories of.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 278000,
+          "char_end": 278020,
+          "text": "middle of March, and",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 664980,
+          "char_end": 665001,
+          "text": "bathe the memories of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "280889572a8c",
+      "sentence": "He answered, very red, to come to the.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 5076,
+          "char_end": 5097,
+          "text": "he answered, very red",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 173364,
+          "char_end": 173378,
+          "text": "to come to the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c910779a3e0c",
+      "sentence": "Head to foot. The, because the stairs were.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 564218,
+          "char_end": 564235,
+          "text": "head to foot. The",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 161203,
+          "char_end": 161226,
+          "text": "because the stairs were",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "23d6cb2992c3",
+      "sentence": "Her face in her, hypothesis) still remains (III.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 19234,
+          "char_end": 19249,
+          "text": "her face in her",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 254393,
+          "char_end": 254423,
+          "text": "hypothesis) still remains (III",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "ce6b163a1ad5",
+      "sentence": "The fallen tree, and, probably wants a place.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 94380,
+          "char_end": 94400,
+          "text": "the fallen tree, and",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 378716,
+          "char_end": 378738,
+          "text": "probably wants a place",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a383eeb54a47",
+      "sentence": "How far the morning, the day; and being.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 100906,
+          "char_end": 100925,
+          "text": "how far the morning",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 203165,
+          "char_end": 203183,
+          "text": "the day; and being",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f377e597401a",
+      "sentence": "Things which we saw, them. These are the, corrupted, their elder.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 186789,
+          "char_end": 186808,
+          "text": "things which we saw",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 258886,
+          "char_end": 258905,
+          "text": "them. These are the",
+          "role": "continuation"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 12765,
+          "char_end": 12787,
+          "text": "corrupted, their elder",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "8adc37fd1c2e",
+      "sentence": "Situated on the banks, might, perhaps, be found, to the house.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 282956,
+          "char_end": 282977,
+          "text": "situated on the banks",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 418466,
+          "char_end": 418490,
+          "text": "might, perhaps, be found",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 156783,
+          "char_end": 156795,
+          "text": "to the house",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "6b85dd6e4bbf",
+      "sentence": "In every part, castle, his dwelling. A great, asked: ‘Has the.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 697111,
+          "char_end": 697132,
+          "text": "in every part, castle",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 82325,
+          "char_end": 82346,
+          "text": "his dwelling. A great",
+          "role": "continuation"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 440810,
+          "char_end": 440825,
+          "text": "asked: ‘Has the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "e3351ca8bfae",
+      "sentence": "Houses are built, and, without any foundation in.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 111529,
+          "char_end": 111550,
+          "text": "houses are built, and",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 266062,
+          "char_end": 266087,
+          "text": "without any foundation in",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d088743029c9",
+      "sentence": "Court, in somewhat plainer, every one that offendeth.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 48679,
+          "char_end": 48705,
+          "text": "court, in somewhat plainer",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 264550,
+          "char_end": 264574,
+          "text": "every one that offendeth",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "1adb2b3b2a38",
+      "sentence": "Mentioned a desire I, hate at Brussels as.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 247184,
+          "char_end": 247204,
+          "text": "mentioned a desire I",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 683710,
+          "char_end": 683729,
+          "text": "hate at Brussels as",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7e322292a410",
+      "sentence": "Must confess that a, at my elbow, if.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 65124,
+          "char_end": 65143,
+          "text": "must confess that a",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 309171,
+          "char_end": 309186,
+          "text": "at my elbow, if",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7ef54f4abb04",
+      "sentence": "K., a, 2 and note, approved of his anxiety, and then on.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 736139,
+          "char_end": 736156,
+          "text": "K., a, 2 and note",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 519570,
+          "char_end": 519593,
+          "text": "approved of his anxiety",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 297465,
+          "char_end": 297476,
+          "text": "and then on",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "683fe6c28e95",
+      "sentence": "On. As charcoal burns, the king was filled.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 175501,
+          "char_end": 175522,
+          "text": "on. As charcoal burns",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 253142,
+          "char_end": 253161,
+          "text": "the king was filled",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9441e7252e15",
+      "sentence": "Winter, was delightful.  The, loot. I remember one.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 68029,
+          "char_end": 68057,
+          "text": "winter, was delightful.  The",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 62151,
+          "char_end": 62171,
+          "text": "loot. I remember one",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "af85e3f9b100",
+      "sentence": "That trembling cry a, with her, promising to, leaf the pressure.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 16580,
+          "char_end": 16600,
+          "text": "that trembling cry a",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 21966,
+          "char_end": 21988,
+          "text": "with her, promising to",
+          "role": "continuation"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 704618,
+          "char_end": 704635,
+          "text": "leaf the pressure",
+          "role": "closing"
+        }
+      ]
+    }
+  ]
+}
