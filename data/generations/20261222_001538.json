@@ -1,0 +1,588 @@
+{
+  "run_id": "20261222_001538",
+  "run_date": "2026-12-22T00:15:38.266879+00:00Z",
+  "seed": 3779837989,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "5bb9e56b85d4",
+      "sentence": "For you must know, Began to cry, but.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 44415,
+          "char_end": 44432,
+          "text": "for you must know",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 6819,
+          "char_end": 6836,
+          "text": "Began to cry, but",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "713afbf466e2",
+      "sentence": "Have thought you would, not hope to get.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 477550,
+          "char_end": 477572,
+          "text": "have thought you would",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 196044,
+          "char_end": 196059,
+          "text": "not hope to get",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "56c44a7ab802",
+      "sentence": "Seigneur Gremio, en connaissez, and more to the, Nature, a part.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 28933,
+          "char_end": 28963,
+          "text": "seigneur Gremio, en connaissez",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 399014,
+          "char_end": 399029,
+          "text": "and more to the",
+          "role": "continuation"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 227102,
+          "char_end": 227116,
+          "text": "Nature, a part",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "263173973184",
+      "sentence": "For months, and knew, birds laugh in the.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 227705,
+          "char_end": 227725,
+          "text": "for months, and knew",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 7436,
+          "char_end": 7454,
+          "text": "birds laugh in the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a9e9c406b568",
+      "sentence": "The pernicious effects produced, says little Prince Ivan, waters of the.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 229591,
+          "char_end": 229622,
+          "text": "the pernicious effects produced",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 149238,
+          "char_end": 149261,
+          "text": "says little Prince Ivan",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 61367,
+          "char_end": 61380,
+          "text": "waters of the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "afbeb9cd29a6",
+      "sentence": "Which makes the sides, say it was created.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 58436,
+          "char_end": 58457,
+          "text": "which makes the sides",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 23572,
+          "char_end": 23590,
+          "text": "say it was created",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "77f17216dd72",
+      "sentence": "Not on account of, Vous voulez peut-être faire.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 531154,
+          "char_end": 531171,
+          "text": "not on account of",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 126501,
+          "char_end": 126528,
+          "text": "Vous voulez peut-être faire",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a968c6aa5064",
+      "sentence": "Had passed forever when, horrified, and begged the.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 141070,
+          "char_end": 141093,
+          "text": "had passed forever when",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 62636,
+          "char_end": 62661,
+          "text": "horrified, and begged the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e0f94dfd4918",
+      "sentence": "Been anything besides that, subject of the Petises, and observation and.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 56547,
+          "char_end": 56573,
+          "text": "been anything besides that",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 214528,
+          "char_end": 214550,
+          "text": "subject of the Petises",
+          "role": "continuation"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 286776,
+          "char_end": 286795,
+          "text": "and observation and",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "5d890bcd196d",
+      "sentence": "Chastity in itself is, by just an hour.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 455011,
+          "char_end": 455032,
+          "text": "chastity in itself is",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 35512,
+          "char_end": 35527,
+          "text": "by just an hour",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a14d11299dc5",
+      "sentence": "The harbour, we made, place for you.\" The.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 657978,
+          "char_end": 657998,
+          "text": "the harbour, we made",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 339581,
+          "char_end": 339600,
+          "text": "place for you.\" The",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c01ad1739c9f",
+      "sentence": "Thomas’s Mount, long, that there was no.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 15194,
+          "char_end": 15214,
+          "text": "Thomas’s Mount, long",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 124543,
+          "char_end": 124560,
+          "text": "that there was no",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d003c8e7720c",
+      "sentence": "Old grandfather told them, so old a pain.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 66279,
+          "char_end": 66304,
+          "text": "old grandfather told them",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 133366,
+          "char_end": 133379,
+          "text": "so old a pain",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f62339cb24cb",
+      "sentence": "His body. With extraordinary, arrives in the world.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 25490,
+          "char_end": 25518,
+          "text": "his body. With extraordinary",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 83177,
+          "char_end": 83197,
+          "text": "arrives in the world",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "87cac9528001",
+      "sentence": "Conviction. These arguments might, to the mind will, grey hairs were.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 309253,
+          "char_end": 309286,
+          "text": "conviction. These arguments might",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 379553,
+          "char_end": 379569,
+          "text": "to the mind will",
+          "role": "continuation"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 21408,
+          "char_end": 21423,
+          "text": "grey hairs were",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "f9e98b143dc1",
+      "sentence": "Which never ceased till, and so a great, leur furie. Bien.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 662858,
+          "char_end": 662881,
+          "text": "which never ceased till",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 198917,
+          "char_end": 198931,
+          "text": "and so a great",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 63001,
+          "char_end": 63017,
+          "text": "leur furie. Bien",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "359ada6a22fe",
+      "sentence": "The cook, and weighed, I gave her a.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 290365,
+          "char_end": 290386,
+          "text": "the cook, and weighed",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 270749,
+          "char_end": 270761,
+          "text": "I gave her a",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "79e02d94634c",
+      "sentence": "Of your Letter--I feel, by the love of.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 139366,
+          "char_end": 139388,
+          "text": "of your Letter--I feel",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 101833,
+          "char_end": 101847,
+          "text": "by the love of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f49e10b266c8",
+      "sentence": "Toward a colored person, course of a long.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 181549,
+          "char_end": 181572,
+          "text": "toward a colored person",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 51050,
+          "char_end": 51066,
+          "text": "course of a long",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "66232cbb25af",
+      "sentence": "That I will pay, abstract of news brought, W., the point.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 266489,
+          "char_end": 266504,
+          "text": "that I will pay",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 99138,
+          "char_end": 99162,
+          "text": "abstract of news brought",
+          "role": "continuation"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 101469,
+          "char_end": 101482,
+          "text": "W., the point",
+          "role": "closing"
+        }
+      ]
+    }
+  ]
+}
