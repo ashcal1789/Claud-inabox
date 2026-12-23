@@ -1,0 +1,598 @@
+{
+  "run_id": "20261223_001527",
+  "run_date": "2026-12-23T00:15:27.156383+00:00Z",
+  "seed": 828004397,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "d377e2c29001",
+      "sentence": "That a man may, WESTERN ASIA. This includes, surrounded him and.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 148956,
+          "char_end": 148970,
+          "text": "that a man may",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 236688,
+          "char_end": 236715,
+          "text": "WESTERN ASIA. This includes",
+          "role": "continuation"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 37161,
+          "char_end": 37179,
+          "text": "surrounded him and",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "3068335730f8",
+      "sentence": "Islets, and not on, specimen from South America, que votre père était à Venise.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 135793,
+          "char_end": 135811,
+          "text": "islets, and not on",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 153789,
+          "char_end": 153816,
+          "text": "specimen from South America",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 132696,
+          "char_end": 132725,
+          "text": "que votre père était à Venise",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "a5a33af38da9",
+      "sentence": "In keen and quivering, flowers, sips the liquor, of their experience.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 58928,
+          "char_end": 58949,
+          "text": "In keen and quivering",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 444942,
+          "char_end": 444966,
+          "text": "flowers, sips the liquor",
+          "role": "continuation"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 135404,
+          "char_end": 135423,
+          "text": "of their experience",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "26f36218407f",
+      "sentence": "You are not guilty, tricks of trade. They, and after the.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 45025,
+          "char_end": 45043,
+          "text": "you are not guilty",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 177826,
+          "char_end": 177847,
+          "text": "tricks of trade. They",
+          "role": "continuation"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 174979,
+          "char_end": 174992,
+          "text": "and after the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "ca0613b3806d",
+      "sentence": "Youth and morning bear, cow, but found the.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 15668,
+          "char_end": 15690,
+          "text": "youth and morning bear",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 19929,
+          "char_end": 19947,
+          "text": "cow, but found the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "865d8ab03f87",
+      "sentence": "Beings, of every power, to-morrow evening I shall.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 129010,
+          "char_end": 129032,
+          "text": "beings, of every power",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 646125,
+          "char_end": 646150,
+          "text": "to-morrow evening I shall",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "1d014345669b",
+      "sentence": "Loose, dissipates and makes, splendid riding equipage. His, I mention this.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 385881,
+          "char_end": 385908,
+          "text": "loose, dissipates and makes",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 50717,
+          "char_end": 50746,
+          "text": "splendid riding equipage. His",
+          "role": "continuation"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 36125,
+          "char_end": 36139,
+          "text": "I mention this",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "753fa593a6a8",
+      "sentence": "Past or future, whereof, An' dat baby was.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 293667,
+          "char_end": 293690,
+          "text": "past or future, whereof",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 143055,
+          "char_end": 143071,
+          "text": "An' dat baby was",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e9a115708d57",
+      "sentence": "Love was not return, was afraid I should.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 186247,
+          "char_end": 186266,
+          "text": "love was not return",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 589067,
+          "char_end": 589086,
+          "text": "was afraid I should",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "cbd62c27a785",
+      "sentence": "Request of \"H.H, up the planks composing.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 6202,
+          "char_end": 6217,
+          "text": "request of \"H.H",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 31589,
+          "char_end": 31612,
+          "text": "up the planks composing",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f8d256921c40",
+      "sentence": "Just the smoke of, is but as it.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 46596,
+          "char_end": 46613,
+          "text": "just the smoke of",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 103714,
+          "char_end": 103726,
+          "text": "is but as it",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "71ad27cca270",
+      "sentence": "Be greater the desire, me off to the.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 369772,
+          "char_end": 369793,
+          "text": "be greater the desire",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 154724,
+          "char_end": 154737,
+          "text": "me off to the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7620d33008d1",
+      "sentence": "Proved himself an instrument, his wisdom in choice.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 110832,
+          "char_end": 110860,
+          "text": "proved himself an instrument",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 4500,
+          "char_end": 4520,
+          "text": "his wisdom in choice",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e4975a2a8023",
+      "sentence": "Among the Betsileo of, on my way to.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 742942,
+          "char_end": 742963,
+          "text": "among the Betsileo of",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 81484,
+          "char_end": 81496,
+          "text": "on my way to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "44e187da4574",
+      "sentence": "And give him this, took up proved to.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 80898,
+          "char_end": 80915,
+          "text": "and give him this",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 472982,
+          "char_end": 472999,
+          "text": "took up proved to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9909e481dfb3",
+      "sentence": "Have the fine point, conquered by an army, here he seizes.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 107987,
+          "char_end": 108006,
+          "text": "have the fine point",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 299064,
+          "char_end": 299084,
+          "text": "conquered by an army",
+          "role": "continuation"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 10176,
+          "char_end": 10190,
+          "text": "here he seizes",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "b8e5b8213299",
+      "sentence": "Boulders and the presence, might be supposed to.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 578469,
+          "char_end": 578494,
+          "text": "boulders and the presence",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 447304,
+          "char_end": 447324,
+          "text": "might be supposed to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6cf68b605bae",
+      "sentence": "Is dated, “Fortress of, Sulivan remarks, that the, et bleue, un.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 89829,
+          "char_end": 89851,
+          "text": "is dated, “Fortress of",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 450715,
+          "char_end": 450740,
+          "text": "Sulivan remarks, that the",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 89603,
+          "char_end": 89615,
+          "text": "et bleue, un",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "fc3713fd89b5",
+      "sentence": "Some little boys to, the sound of the.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 129063,
+          "char_end": 129082,
+          "text": "some little boys to",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 72384,
+          "char_end": 72400,
+          "text": "the sound of the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a71db788ef7b",
+      "sentence": "To live and die, placer au nombre des.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 2521,
+          "char_end": 2536,
+          "text": "to live and die",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 37885,
+          "char_end": 37905,
+          "text": "placer au nombre des",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
