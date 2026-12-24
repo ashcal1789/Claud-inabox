@@ -1,0 +1,588 @@
+{
+  "run_id": "20261224_001517",
+  "run_date": "2026-12-24T00:15:17.139137+00:00Z",
+  "seed": 2965086581,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "39686755390f",
+      "sentence": "No reasoning could ever, The Beagle arrived here.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 289582,
+          "char_end": 289605,
+          "text": "no reasoning could ever",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 189736,
+          "char_end": 189759,
+          "text": "The Beagle arrived here",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b4e695eff627",
+      "sentence": "Just that I should, pace to each guest, north; three of.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 247952,
+          "char_end": 247970,
+          "text": "just that I should",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 38024,
+          "char_end": 38042,
+          "text": "pace to each guest",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 82750,
+          "char_end": 82765,
+          "text": "north; three of",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "1de2045e33fb",
+      "sentence": "Abstain from women, but, brooks in meadows run.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 685448,
+          "char_end": 685471,
+          "text": "abstain from women, but",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 72889,
+          "char_end": 72910,
+          "text": "brooks in meadows run",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0ed5a52f2f53",
+      "sentence": "Been in the middle, larger, saner brood of.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 198230,
+          "char_end": 198248,
+          "text": "been in the middle",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 623243,
+          "char_end": 623265,
+          "text": "larger, saner brood of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "8e594c84f2aa",
+      "sentence": "Fresh corn and wheat, is not often at, feature of his.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 433409,
+          "char_end": 433429,
+          "text": "fresh corn and wheat",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 80891,
+          "char_end": 80906,
+          "text": "is not often at",
+          "role": "continuation"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 149885,
+          "char_end": 149899,
+          "text": "feature of his",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "f800c7aad987",
+      "sentence": "The music of the, case of water changing.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 153345,
+          "char_end": 153361,
+          "text": "the music of the",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 65759,
+          "char_end": 65781,
+          "text": "case of water changing",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "736807b24016",
+      "sentence": "Congress, on which they, Is the master at.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 467456,
+          "char_end": 467479,
+          "text": "congress, on which they",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 355594,
+          "char_end": 355610,
+          "text": "Is the master at",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fd275593cd9d",
+      "sentence": "Quarrel with the Devil, of the natives attempting.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 24260,
+          "char_end": 24282,
+          "text": "quarrel with the Devil",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 592971,
+          "char_end": 592996,
+          "text": "of the natives attempting",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "8699842d27f3",
+      "sentence": "One blow, and in, running in general terms.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 470392,
+          "char_end": 470408,
+          "text": "one blow, and in",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 241053,
+          "char_end": 241077,
+          "text": "running in general terms",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e22558f89def",
+      "sentence": "Heaping up the greatest, believe that he disturbs, and for the.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 57420,
+          "char_end": 57443,
+          "text": "heaping up the greatest",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 183956,
+          "char_end": 183980,
+          "text": "believe that he disturbs",
+          "role": "continuation"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 189447,
+          "char_end": 189458,
+          "text": "and for the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "90c32d007533",
+      "sentence": "Dwarf, and what she, or if, after reflection, pressing it forward.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 203395,
+          "char_end": 203414,
+          "text": "dwarf, and what she",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 66799,
+          "char_end": 66822,
+          "text": "or if, after reflection",
+          "role": "continuation"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 535748,
+          "char_end": 535767,
+          "text": "pressing it forward",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "27fe065843e5",
+      "sentence": "And past my apron, naturally very impatient, suffered.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 92015,
+          "char_end": 92032,
+          "text": "And past my apron",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 85287,
+          "char_end": 85321,
+          "text": "naturally very impatient, suffered",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9ec10b8c60e5",
+      "sentence": "Before--and my eyes, fatigued, form another definition of.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 161357,
+          "char_end": 161386,
+          "text": "before--and my eyes, fatigued",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 140304,
+          "char_end": 140330,
+          "text": "form another definition of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "eb5b67833a53",
+      "sentence": "O He gives to, with such formidable weapons.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 14517,
+          "char_end": 14530,
+          "text": "O He gives to",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 408741,
+          "char_end": 408769,
+          "text": "with such formidable weapons",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "cbf44cfe02d3",
+      "sentence": "Its representative, the State, implied in the Elder.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 605158,
+          "char_end": 605187,
+          "text": "its representative, the State",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 307385,
+          "char_end": 307405,
+          "text": "implied in the Elder",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "eb331517abe8",
+      "sentence": "Face that smiles on, those two handsome children, Golden Bough which.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 8413,
+          "char_end": 8432,
+          "text": "face that smiles on",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 44711,
+          "char_end": 44738,
+          "text": "those two handsome children",
+          "role": "continuation"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 22285,
+          "char_end": 22303,
+          "text": "Golden Bough which",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "4eed5680586b",
+      "sentence": "And I am just, for the gods and.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 87843,
+          "char_end": 87856,
+          "text": "and I am just",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 46943,
+          "char_end": 46959,
+          "text": "for the gods and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0cfe1d47a1f2",
+      "sentence": "Forth the most hideous, his way. It so, afternoon, being in.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 513001,
+          "char_end": 513023,
+          "text": "forth the most hideous",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 443962,
+          "char_end": 443976,
+          "text": "his way. It so",
+          "role": "continuation"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 493530,
+          "char_end": 493549,
+          "text": "afternoon, being in",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "493eb2896c42",
+      "sentence": "The chief would have, itself to another with.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 645597,
+          "char_end": 645617,
+          "text": "The chief would have",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 241090,
+          "char_end": 241112,
+          "text": "itself to another with",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "46fb0b009efd",
+      "sentence": "Saw the hopeless grief, not only drink this.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 12543,
+          "char_end": 12565,
+          "text": "saw the hopeless grief",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 103885,
+          "char_end": 103904,
+          "text": "not only drink this",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
