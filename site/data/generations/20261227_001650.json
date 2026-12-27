@@ -1,0 +1,588 @@
+{
+  "run_id": "20261227_001650",
+  "run_date": "2026-12-27T00:16:50.821577+00:00Z",
+  "seed": 1275709394,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "b909eeed277a",
+      "sentence": "Answering back to him, through which in some.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 58515,
+          "char_end": 58536,
+          "text": "answering back to him",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 343101,
+          "char_end": 343122,
+          "text": "through which in some",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c0058ae7ad51",
+      "sentence": "That we expect should, where to avoid their.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 383458,
+          "char_end": 383479,
+          "text": "that we expect should",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 127756,
+          "char_end": 127776,
+          "text": "where to avoid their",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9b1a64699725",
+      "sentence": "More quarrel with the, we know that he.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 24255,
+          "char_end": 24276,
+          "text": "more quarrel with the",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 378339,
+          "char_end": 378354,
+          "text": "we know that he",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9e6047661335",
+      "sentence": "Striking fire with a, of hatred or vengeance.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 242184,
+          "char_end": 242204,
+          "text": "striking fire with a",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 182199,
+          "char_end": 182221,
+          "text": "of hatred or vengeance",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "98327e046b95",
+      "sentence": "When a lad has, known her long, and.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 148741,
+          "char_end": 148755,
+          "text": "when a lad has",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 170437,
+          "char_end": 170456,
+          "text": "known her long, and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e4fa5826b02a",
+      "sentence": "En conjure, soyez, en, full to repletion and.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 133076,
+          "char_end": 133097,
+          "text": "en conjure, soyez, en",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 435593,
+          "char_end": 435614,
+          "text": "full to repletion and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3808d8eab4bf",
+      "sentence": "Than our own internal, rather principle, to be.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 18478,
+          "char_end": 18499,
+          "text": "than our own internal",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 174001,
+          "char_end": 174024,
+          "text": "rather principle, to be",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3e9c49a73dbd",
+      "sentence": "Welcome those of the, up their old cart.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 260650,
+          "char_end": 260670,
+          "text": "welcome those of the",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 194539,
+          "char_end": 194556,
+          "text": "up their old cart",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "82eed55e46ac",
+      "sentence": "The waves, with his, he struck him several, this--but I really.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 88296,
+          "char_end": 88315,
+          "text": "the waves, with his",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 253525,
+          "char_end": 253546,
+          "text": "he struck him several",
+          "role": "continuation"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 325194,
+          "char_end": 325212,
+          "text": "this--but I really",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "8b393175d5d4",
+      "sentence": "Were so fond of, so much as David, himself a wagtail.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 507583,
+          "char_end": 507598,
+          "text": "were so fond of",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 66204,
+          "char_end": 66220,
+          "text": "so much as David",
+          "role": "continuation"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 209662,
+          "char_end": 209679,
+          "text": "himself a wagtail",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "f602993d9a7c",
+      "sentence": "Reflect, a bird may, poor Demby was no.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 232955,
+          "char_end": 232974,
+          "text": "reflect, a bird may",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 61598,
+          "char_end": 61615,
+          "text": "poor Demby was no",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "aaab8ee22eb5",
+      "sentence": "Cannot be a small, for, every minute, I, luck might happen.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 277227,
+          "char_end": 277244,
+          "text": "cannot be a small",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 31808,
+          "char_end": 31828,
+          "text": "for, every minute, I",
+          "role": "continuation"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 5345,
+          "char_end": 5362,
+          "text": "luck might happen",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "e7c731eec8b6",
+      "sentence": "Lose as much of, of five minutes they, Of natural philosophy.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 437359,
+          "char_end": 437374,
+          "text": "lose as much of",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 22588,
+          "char_end": 22608,
+          "text": "of five minutes they",
+          "role": "continuation"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 7227,
+          "char_end": 7248,
+          "text": "Of natural philosophy",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "8c64264d3eef",
+      "sentence": "And all the bees, circulation. (With a prefatory, good cause; and.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 122600,
+          "char_end": 122616,
+          "text": "and all the bees",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 191886,
+          "char_end": 191916,
+          "text": "circulation. (With a prefatory",
+          "role": "continuation"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 135453,
+          "char_end": 135468,
+          "text": "good cause; and",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "a3354cb4b3de",
+      "sentence": "Glass of water's all, resigning himself, he fell.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 168397,
+          "char_end": 168417,
+          "text": "glass of water's all",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 25749,
+          "char_end": 25775,
+          "text": "resigning himself, he fell",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e2259494a107",
+      "sentence": "Truly a matter of, too high, and the.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 163784,
+          "char_end": 163801,
+          "text": "truly a matter of",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 472482,
+          "char_end": 472499,
+          "text": "too high, and the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7995d634b8d8",
+      "sentence": "Then the State was, everything I have had.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 623280,
+          "char_end": 623298,
+          "text": "then the State was",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 224237,
+          "char_end": 224258,
+          "text": "everything I have had",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "77d62db4f92d",
+      "sentence": "Ni surpris, ni affligé. La, when, as I conceive, great encouragement to.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 141592,
+          "char_end": 141618,
+          "text": "ni surpris, ni affligé. La",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 55348,
+          "char_end": 55367,
+          "text": "when, as I conceive",
+          "role": "continuation"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 12935,
+          "char_end": 12957,
+          "text": "great encouragement to",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "308c1e372e8b",
+      "sentence": "Necessarily passive: wherefore the, The vessel drove before.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 200632,
+          "char_end": 200666,
+          "text": "necessarily passive: wherefore the",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 380460,
+          "char_end": 380483,
+          "text": "The vessel drove before",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e15802ee8dae",
+      "sentence": "Up to our knees, lilies and roses, virtue.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 387681,
+          "char_end": 387696,
+          "text": "up to our knees",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 455804,
+          "char_end": 455828,
+          "text": "lilies and roses, virtue",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
