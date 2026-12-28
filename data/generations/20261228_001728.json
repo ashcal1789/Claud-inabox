@@ -1,0 +1,588 @@
+{
+  "run_id": "20261228_001728",
+  "run_date": "2026-12-28T00:17:28.902458+00:00Z",
+  "seed": 616968855,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "8afed324d07d",
+      "sentence": "Already.  It is bad, drawn out to too.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 257389,
+          "char_end": 257408,
+          "text": "already.  It is bad",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 133866,
+          "char_end": 133882,
+          "text": "drawn out to too",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "789655d0dec1",
+      "sentence": "Young girls. For this, Did He who made.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 475346,
+          "char_end": 475367,
+          "text": "young girls. For this",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 22075,
+          "char_end": 22090,
+          "text": "Did He who made",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "25ea8e8d12c4",
+      "sentence": "Two substances, the bodies, Give me odorous at.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 200052,
+          "char_end": 200078,
+          "text": "two substances, the bodies",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 433602,
+          "char_end": 433620,
+          "text": "Give me odorous at",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "48508f4e60e2",
+      "sentence": "I may boil the, this heroic treatment she.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 96916,
+          "char_end": 96930,
+          "text": "I may boil the",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 32515,
+          "char_end": 32540,
+          "text": "this heroic treatment she",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "93bc4305f8d2",
+      "sentence": "Shall for the good, let me ask a.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 90749,
+          "char_end": 90767,
+          "text": "shall for the good",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 44271,
+          "char_end": 44283,
+          "text": "let me ask a",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "2782d5ba7129",
+      "sentence": "So when you and, CAT WHO BECAME HEAD-FORESTER, THE LITTLE BOY.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 73253,
+          "char_end": 73268,
+          "text": "So when you and",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 2294,
+          "char_end": 2322,
+          "text": "CAT WHO BECAME HEAD-FORESTER",
+          "role": "continuation"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 6416,
+          "char_end": 6430,
+          "text": "THE LITTLE BOY",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "4211f23c151d",
+      "sentence": "What name was best, be a modification (i, was now but.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 41289,
+          "char_end": 41307,
+          "text": "what name was best",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 98568,
+          "char_end": 98588,
+          "text": "be a modification (i",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 50949,
+          "char_end": 50960,
+          "text": "was now but",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "7e36028ce777",
+      "sentence": "The combustion. What we, I saw the marriage, ne vois point.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 57077,
+          "char_end": 57100,
+          "text": "the combustion. What we",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 47832,
+          "char_end": 47850,
+          "text": "I saw the marriage",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 48958,
+          "char_end": 48971,
+          "text": "ne vois point",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "04719cf67b56",
+      "sentence": "Refines our enjoyments, but, upon. We were therefore, be able to.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 34153,
+          "char_end": 34180,
+          "text": "refines our enjoyments, but",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 107008,
+          "char_end": 107031,
+          "text": "upon. We were therefore",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 78481,
+          "char_end": 78491,
+          "text": "be able to",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "d4f788e57ea9",
+      "sentence": "Southward of the Plata, be hindered by any.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 341537,
+          "char_end": 341559,
+          "text": "southward of the Plata",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 331913,
+          "char_end": 331931,
+          "text": "be hindered by any",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "df80450c5bf4",
+      "sentence": "At, or after our, him. ‘I know what.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 33982,
+          "char_end": 33998,
+          "text": "at, or after our",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 396710,
+          "char_end": 396727,
+          "text": "him. ‘I know what",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "4c2f08f219b1",
+      "sentence": "The whole story with, me some of his.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 319876,
+          "char_end": 319896,
+          "text": "the whole story with",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 553825,
+          "char_end": 553839,
+          "text": "me some of his",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "5455b1cd48a9",
+      "sentence": "And contenting himself with, red, louring aspect of.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 281232,
+          "char_end": 281259,
+          "text": "And contenting himself with",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 482894,
+          "char_end": 482916,
+          "text": "red, louring aspect of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "bfdf1c2b1883",
+      "sentence": "Upon the table, threw, in Hampshire, at the.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 264271,
+          "char_end": 264292,
+          "text": "upon the table, threw",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 472357,
+          "char_end": 472377,
+          "text": "in Hampshire, at the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "96337ea0ef6c",
+      "sentence": "We, or, rather, they, occupations is to knock.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 633564,
+          "char_end": 633584,
+          "text": "We, or, rather, they",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 167986,
+          "char_end": 168009,
+          "text": "occupations is to knock",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9d530111fc02",
+      "sentence": "Examination of his divine, Vous voulez avoir Gremio.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 533619,
+          "char_end": 533644,
+          "text": "examination of his divine",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 55836,
+          "char_end": 55860,
+          "text": "Vous voulez avoir Gremio",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "384812882111",
+      "sentence": "Eye and blood-covered face, nothing, because she was.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 179953,
+          "char_end": 179979,
+          "text": "eye and blood-covered face",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 97285,
+          "char_end": 97309,
+          "text": "nothing, because she was",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f1690b64613b",
+      "sentence": "Weeds, empty barrels caused, mother bore me in, to the evidence.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 35758,
+          "char_end": 35785,
+          "text": "weeds, empty barrels caused",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 3662,
+          "char_end": 3679,
+          "text": "mother bore me in",
+          "role": "continuation"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 205864,
+          "char_end": 205879,
+          "text": "to the evidence",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "3bdb7f9c741a",
+      "sentence": "Fresh from London, but, no other fresh meat, the emotion be.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 68911,
+          "char_end": 68933,
+          "text": "fresh from London, but",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 508147,
+          "char_end": 508166,
+          "text": "no other fresh meat",
+          "role": "continuation"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 260774,
+          "char_end": 260788,
+          "text": "the emotion be",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "cb52f4e96ddc",
+      "sentence": "Gone! The babes in, time bestowed and spent.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 42360,
+          "char_end": 42378,
+          "text": "gone! The babes in",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 263027,
+          "char_end": 263050,
+          "text": "time bestowed and spent",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
