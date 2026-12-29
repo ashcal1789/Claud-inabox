@@ -1,0 +1,598 @@
+{
+  "run_id": "20261229_001938",
+  "run_date": "2026-12-29T00:19:38.635013+00:00Z",
+  "seed": 1464159808,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "32e134b84ade",
+      "sentence": "Fathers in their turns, the fire will burn, in a manner.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 140012,
+          "char_end": 140034,
+          "text": "fathers in their turns",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 62516,
+          "char_end": 62534,
+          "text": "the fire will burn",
+          "role": "continuation"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 587216,
+          "char_end": 587227,
+          "text": "in a manner",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "03a277288ef9",
+      "sentence": "Its general existence on, belonging to a castle.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 60347,
+          "char_end": 60371,
+          "text": "its general existence on",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 160549,
+          "char_end": 160570,
+          "text": "belonging to a castle",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0d1c87f5a096",
+      "sentence": "In spite of frosts, would my stranger go, Well, this will.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 419721,
+          "char_end": 419739,
+          "text": "in spite of frosts",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 2416,
+          "char_end": 2436,
+          "text": "would my stranger go",
+          "role": "continuation"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 628098,
+          "char_end": 628113,
+          "text": "Well, this will",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "124f42c3d793",
+      "sentence": "He visited the arsenal, prince took care to.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 99751,
+          "char_end": 99773,
+          "text": "he visited the arsenal",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 363277,
+          "char_end": 363296,
+          "text": "prince took care to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f7bf0561b67e",
+      "sentence": "Be startled if I, what we supposed to.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 213855,
+          "char_end": 213871,
+          "text": "be startled if I",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 637337,
+          "char_end": 637356,
+          "text": "what we supposed to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "70e0b0f5b957",
+      "sentence": "A large nosegay crowns, could be no reasoner, along in manufactures.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 423353,
+          "char_end": 423375,
+          "text": "a large nosegay crowns",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 78991,
+          "char_end": 79011,
+          "text": "could be no reasoner",
+          "role": "continuation"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 304988,
+          "char_end": 305009,
+          "text": "along in manufactures",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "0ab96e703636",
+      "sentence": "To the man who, an issue beyond our.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 72605,
+          "char_end": 72619,
+          "text": "to the man who",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 295694,
+          "char_end": 295713,
+          "text": "an issue beyond our",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "8f9000ff9357",
+      "sentence": "Woman myself; how do, incessant incursions of the.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 155195,
+          "char_end": 155215,
+          "text": "woman myself; how do",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 282525,
+          "char_end": 282552,
+          "text": "incessant incursions of the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a74c57fa9cc4",
+      "sentence": "The frost beheads it, she was all alone.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 32460,
+          "char_end": 32480,
+          "text": "The frost beheads it",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 89434,
+          "char_end": 89451,
+          "text": "she was all alone",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "232c467db79b",
+      "sentence": "Vanished from my sight, clock, with boats, and, their chattering and.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 1730,
+          "char_end": 1752,
+          "text": "vanished from my sight",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 42179,
+          "char_end": 42201,
+          "text": "clock, with boats, and",
+          "role": "continuation"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 79371,
+          "char_end": 79391,
+          "text": "their chattering and",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "1abbb6ee6b7c",
+      "sentence": "The distant sea, the, world, is, in the.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 545214,
+          "char_end": 545234,
+          "text": "the distant sea, the",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 106273,
+          "char_end": 106290,
+          "text": "world, is, in the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "86b86261413a",
+      "sentence": "Danger and death to, protect the Project Gutenberg.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 1700,
+          "char_end": 1719,
+          "text": "danger and death to",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 166673,
+          "char_end": 166702,
+          "text": "protect the Project Gutenberg",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "edb716d264e4",
+      "sentence": "A speech more eloquent, even in quiet sandy.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 4461,
+          "char_end": 4483,
+          "text": "a speech more eloquent",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 504004,
+          "char_end": 504023,
+          "text": "even in quiet sandy",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "bd10fbe3e514",
+      "sentence": "Design of Nature, never, have thought about the.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 207350,
+          "char_end": 207373,
+          "text": "design of Nature, never",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 33627,
+          "char_end": 33649,
+          "text": "have thought about the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "88ce6a644ab3",
+      "sentence": "Fruit in our gardens, you doing?\" she cried.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 257856,
+          "char_end": 257876,
+          "text": "fruit in our gardens",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 23126,
+          "char_end": 23147,
+          "text": "you doing?\" she cried",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fdf714dfbaa1",
+      "sentence": "Ease by the fire, now that part of.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 33540,
+          "char_end": 33556,
+          "text": "ease by the fire",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 126329,
+          "char_end": 126345,
+          "text": "now that part of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "7c0609665c76",
+      "sentence": "Will ever presume to, legs, and, suffocated, she, rooted in the.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 268955,
+          "char_end": 268975,
+          "text": "will ever presume to",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 39294,
+          "char_end": 39320,
+          "text": "legs, and, suffocated, she",
+          "role": "continuation"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 18923,
+          "char_end": 18936,
+          "text": "rooted in the",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "0811e45667f1",
+      "sentence": "Vigorous growth.  Nevertheless, on, so she did not, that the children.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 585270,
+          "char_end": 585304,
+          "text": "vigorous growth.  Nevertheless, on",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 30672,
+          "char_end": 30686,
+          "text": "so she did not",
+          "role": "continuation"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 136904,
+          "char_end": 136921,
+          "text": "that the children",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "a35bcf7aeb9e",
+      "sentence": "The state of society, been treated at large.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 661920,
+          "char_end": 661940,
+          "text": "the state of society",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 353028,
+          "char_end": 353049,
+          "text": "been treated at large",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "5df5d8acfcf6",
+      "sentence": "The tents and collected, the maize till the, Is sweetest nutriment.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 417604,
+          "char_end": 417627,
+          "text": "the tents and collected",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 451964,
+          "char_end": 451982,
+          "text": "the maize till the",
+          "role": "continuation"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 34277,
+          "char_end": 34298,
+          "text": "Is sweetest nutriment",
+          "role": "closing"
+        }
+      ]
+    }
+  ]
+}
