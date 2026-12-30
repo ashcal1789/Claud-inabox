@@ -1,0 +1,598 @@
+{
+  "run_id": "20261230_001532",
+  "run_date": "2026-12-30T00:15:32.837316+00:00Z",
+  "seed": 800794132,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "a174f3c41f0d",
+      "sentence": "Says the bear, \"and, de cette ville en.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 117026,
+          "char_end": 117045,
+          "text": "says the bear, \"and",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 144794,
+          "char_end": 144811,
+          "text": "de cette ville en",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "19f43a0b934c",
+      "sentence": "His green way beguile, slaves. Their names were, is another larger.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 151145,
+          "char_end": 151166,
+          "text": "his green way beguile",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 39191,
+          "char_end": 39215,
+          "text": "slaves. Their names were",
+          "role": "continuation"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 86030,
+          "char_end": 86047,
+          "text": "is another larger",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "6ca260459c01",
+      "sentence": "Is by the violent, the hands of Deputy-Sheriff.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 219882,
+          "char_end": 219899,
+          "text": "is by the violent",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 187093,
+          "char_end": 187120,
+          "text": "the hands of Deputy-Sheriff",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "04b74e9d0649",
+      "sentence": "A heaven in hell, of the Traveller’s, in this instance.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 16127,
+          "char_end": 16143,
+          "text": "a heaven in hell",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 289609,
+          "char_end": 289627,
+          "text": "of the Traveller’s",
+          "role": "continuation"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 145988,
+          "char_end": 146004,
+          "text": "in this instance",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "880a6b8cd1fc",
+      "sentence": "The well. He took, Holmes, and immediately taken.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 485099,
+          "char_end": 485116,
+          "text": "the well. He took",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 180338,
+          "char_end": 180367,
+          "text": "Holmes, and immediately taken",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "aabdf96503c7",
+      "sentence": "Kiss. It had been, result of this kind, have almost banished.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 44507,
+          "char_end": 44524,
+          "text": "kiss. It had been",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 74629,
+          "char_end": 74648,
+          "text": "result of this kind",
+          "role": "continuation"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 280507,
+          "char_end": 280527,
+          "text": "have almost banished",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "f7468844122f",
+      "sentence": "Head high enough, it, science. And if moral, the real identities.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 52023,
+          "char_end": 52043,
+          "text": "head high enough, it",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 107995,
+          "char_end": 108016,
+          "text": "science. And if moral",
+          "role": "continuation"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 606847,
+          "char_end": 606866,
+          "text": "the real identities",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "cae06f83ac9d",
+      "sentence": "Courtiers quaint, in kingdoms, world, but not to.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 118704,
+          "char_end": 118733,
+          "text": "Courtiers quaint, in kingdoms",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 318876,
+          "char_end": 318893,
+          "text": "world, but not to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "a86c56b0411c",
+      "sentence": "Conceived through God (by, afraid Wordsworth went rather, the father sent.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 39037,
+          "char_end": 39062,
+          "text": "conceived through God (by",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 197011,
+          "char_end": 197040,
+          "text": "afraid Wordsworth went rather",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 312657,
+          "char_end": 312672,
+          "text": "the father sent",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "d4197597214f",
+      "sentence": "PETRUCHIO.--Le plus petit, shadows in my own.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 122801,
+          "char_end": 122826,
+          "text": "PETRUCHIO.--Le plus petit",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 30211,
+          "char_end": 30228,
+          "text": "shadows in my own",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "c0991b2901af",
+      "sentence": "Autumn chiefly, do I, the rest of them.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 319279,
+          "char_end": 319299,
+          "text": "autumn chiefly, do I",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 453614,
+          "char_end": 453630,
+          "text": "the rest of them",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b61c68b610f0",
+      "sentence": "As ever, but toward, with it, and when.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 770075,
+          "char_end": 770094,
+          "text": "as ever, but toward",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 121972,
+          "char_end": 121989,
+          "text": "with it, and when",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "4c10f53ad67a",
+      "sentence": "Neither sufficiently; of course, Doth not retract a.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 54091,
+          "char_end": 54122,
+          "text": "neither sufficiently; of course",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 28704,
+          "char_end": 28722,
+          "text": "Doth not retract a",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "536d679b4d8f",
+      "sentence": "Frame thy fearful symmetry, bent and raised her, reeds, the whispering.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 22201,
+          "char_end": 22227,
+          "text": "frame thy fearful symmetry",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 589186,
+          "char_end": 589205,
+          "text": "bent and raised her",
+          "role": "continuation"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 45310,
+          "char_end": 45331,
+          "text": "reeds, the whispering",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "547e6a7931e4",
+      "sentence": "States may realize them, a young woman to.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 336268,
+          "char_end": 336291,
+          "text": "States may realize them",
+          "role": "seed"
+        },
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 86945,
+          "char_end": 86961,
+          "text": "a young woman to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "d5625cfb1556",
+      "sentence": "Merry, and join with, my esteem for you.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 7530,
+          "char_end": 7550,
+          "text": "merry, and join with",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 76701,
+          "char_end": 76718,
+          "text": "my esteem for you",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3ece00ee6d98",
+      "sentence": "Port Desire. With the, the labour of two, to have a.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 10876,
+          "char_end": 10897,
+          "text": "Port Desire. With the",
+          "role": "seed"
+        },
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 56069,
+          "char_end": 56086,
+          "text": "the labour of two",
+          "role": "continuation"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 286323,
+          "char_end": 286332,
+          "text": "to have a",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "36050fb1f014",
+      "sentence": "Yes” to everything, with, bad do them evil.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 39074,
+          "char_end": 39098,
+          "text": "yes” to everything, with",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 46701,
+          "char_end": 46717,
+          "text": "bad do them evil",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "af6bea6ff74f",
+      "sentence": "Follows that it is, d by the genial.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 340721,
+          "char_end": 340739,
+          "text": "follows that it is",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 8400,
+          "char_end": 8415,
+          "text": "d by the genial",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b9f10df19377",
+      "sentence": "Only a very little, II. xix.) through the.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 365144,
+          "char_end": 365162,
+          "text": "only a very little",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 136893,
+          "char_end": 136914,
+          "text": "II. xix.) through the",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
