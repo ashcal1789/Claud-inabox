@@ -1,0 +1,578 @@
+{
+  "run_id": "20261231_001605",
+  "run_date": "2026-12-31T00:16:05.999433+00:00Z",
+  "seed": 3862149814,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "73d512e9c721",
+      "sentence": "Build a house, it, about it. These men, ready to throw.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 385714,
+          "char_end": 385731,
+          "text": "build a house, it",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 607588,
+          "char_end": 607607,
+          "text": "about it. These men",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 78119,
+          "char_end": 78133,
+          "text": "ready to throw",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "e5e5428e21c0",
+      "sentence": "The moonlight, and communicating, our usual good luck.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 307883,
+          "char_end": 307915,
+          "text": "the moonlight, and communicating",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 474223,
+          "char_end": 474242,
+          "text": "our usual good luck",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "1adf4af3df03",
+      "sentence": "Instead of swallowing the, matter over during the.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 80434,
+          "char_end": 80459,
+          "text": "instead of swallowing the",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 193847,
+          "char_end": 193869,
+          "text": "matter over during the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "cd3fcfd7f1d2",
+      "sentence": "Ami Licio, que la, more air into the.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 112772,
+          "char_end": 112789,
+          "text": "ami Licio, que la",
+          "role": "seed"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 121427,
+          "char_end": 121444,
+          "text": "more air into the",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "49e55b890e93",
+      "sentence": "From the idea of, from the sides of.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 174070,
+          "char_end": 174086,
+          "text": "from the idea of",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 538094,
+          "char_end": 538111,
+          "text": "from the sides of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "2e230255fc29",
+      "sentence": "Whom 150 were for working, happen unto any one, candle, and gives.",
+      "fragments": [
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 352720,
+          "char_end": 352745,
+          "text": "whom 150 were for working",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 288307,
+          "char_end": 288326,
+          "text": "happen unto any one",
+          "role": "continuation"
+        },
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 5196,
+          "char_end": 5213,
+          "text": "candle, and gives",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "3c5372ad4d4e",
+      "sentence": "Greatly overrated; and it, far as he can, www.pgdp.net.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 134425,
+          "char_end": 134450,
+          "text": "greatly overrated; and it",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 463463,
+          "char_end": 463476,
+          "text": "far as he can",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 1195,
+          "char_end": 1207,
+          "text": "www.pgdp.net",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "45fd4969f4f8",
+      "sentence": "Grandchildren may see the, lie-by for a day.",
+      "fragments": [
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 97105,
+          "char_end": 97130,
+          "text": "grandchildren may see the",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 680926,
+          "char_end": 680942,
+          "text": "lie-by for a day",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "2268c98b57a0",
+      "sentence": "Have gone forward to, standard with which to.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 207625,
+          "char_end": 207645,
+          "text": "have gone forward to",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 30928,
+          "char_end": 30950,
+          "text": "standard with which to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fe4c8cf8ab67",
+      "sentence": "Be summed up in, Hudson, you endless Mississippi--nor.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 6141,
+          "char_end": 6156,
+          "text": "be summed up in",
+          "role": "seed"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 527011,
+          "char_end": 527047,
+          "text": "Hudson, you endless Mississippi--nor",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "de170c6fb666",
+      "sentence": "Day (Wednesday) the wind, the chimney-sweeper’s cry.",
+      "fragments": [
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 70645,
+          "char_end": 70669,
+          "text": "day (Wednesday) the wind",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 24650,
+          "char_end": 24675,
+          "text": "the chimney-sweeper’s cry",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "17f1cf0b1934",
+      "sentence": "Of these is said, a heavier task than, Wednesday--tell Haydon to.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 265370,
+          "char_end": 265386,
+          "text": "of these is said",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 111497,
+          "char_end": 111516,
+          "text": "a heavier task than",
+          "role": "continuation"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 35791,
+          "char_end": 35816,
+          "text": "Wednesday--tell Haydon to",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "9f248e82bd5f",
+      "sentence": "Had not been covered, and Meleda on their.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 484962,
+          "char_end": 484982,
+          "text": "had not been covered",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 366927,
+          "char_end": 366946,
+          "text": "and Meleda on their",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e641cb84f3d3",
+      "sentence": "Thee? How can that, that I rested from.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 86146,
+          "char_end": 86164,
+          "text": "thee? How can that",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 224682,
+          "char_end": 224700,
+          "text": "that I rested from",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "348f9f66c79a",
+      "sentence": "Not miss an ear, and fewer superiors, in.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 64970,
+          "char_end": 64985,
+          "text": "not miss an ear",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 36110,
+          "char_end": 36133,
+          "text": "and fewer superiors, in",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "51d05852e01f",
+      "sentence": "And opened it, and, in port.  One morning.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 87399,
+          "char_end": 87417,
+          "text": "and opened it, and",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 551255,
+          "char_end": 551276,
+          "text": "in port.  One morning",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b27aaaeb5520",
+      "sentence": "Balloon floated, by virtue, before my departure to.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 148606,
+          "char_end": 148632,
+          "text": "balloon floated, by virtue",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 80520,
+          "char_end": 80542,
+          "text": "before my departure to",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e53589de3cfa",
+      "sentence": "Every circumstance of shape, by A. J. C.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 152116,
+          "char_end": 152143,
+          "text": "every circumstance of shape",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 162461,
+          "char_end": 162471,
+          "text": "by A. J. C",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "6405165b882f",
+      "sentence": "Must necessarily tend to, water. I decided to, auditors may not.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 135779,
+          "char_end": 135803,
+          "text": "must necessarily tend to",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 43661,
+          "char_end": 43680,
+          "text": "water. I decided to",
+          "role": "continuation"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 221370,
+          "char_end": 221386,
+          "text": "auditors may not",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "ddf3b079d621",
+      "sentence": "Both night and day, little boat o'erspent with.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 21059,
+          "char_end": 21077,
+          "text": "both night and day",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 171915,
+          "char_end": 171941,
+          "text": "little boat o'erspent with",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
