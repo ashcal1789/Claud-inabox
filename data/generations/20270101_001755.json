@@ -1,0 +1,598 @@
+{
+  "run_id": "20270101_001755",
+  "run_date": "2027-01-01T00:17:55.444847+00:00Z",
+  "seed": 698931492,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "6352a028b2c8",
+      "sentence": "Mon garçon, conduis-les à l'office, et, I bear them; but.",
+      "fragments": [
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 12815,
+          "char_end": 12853,
+          "text": "mon garçon, conduis-les à l'office, et",
+          "role": "seed"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 85847,
+          "char_end": 85863,
+          "text": "I bear them; but",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "58533665df8b",
+      "sentence": "Were safe without an, is an idea of.",
+      "fragments": [
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 552255,
+          "char_end": 552275,
+          "text": "were safe without an",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 105568,
+          "char_end": 105581,
+          "text": "is an idea of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "8653ffcf8337",
+      "sentence": "D-up skeletons of kings, he is what he.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 652934,
+          "char_end": 652957,
+          "text": "d-up skeletons of kings",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 21445,
+          "char_end": 21458,
+          "text": "he is what he",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "40860a953620",
+      "sentence": "Ideas with respect to, the bishop of Tournay.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 84735,
+          "char_end": 84756,
+          "text": "Ideas with respect to",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 241524,
+          "char_end": 241545,
+          "text": "the bishop of Tournay",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "3d94f0f2f539",
+      "sentence": "And giving them to, commanding. At an order.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 392052,
+          "char_end": 392070,
+          "text": "and giving them to",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 31245,
+          "char_end": 31268,
+          "text": "commanding. At an order",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "26703019ff14",
+      "sentence": "View in the middle, day of St. John, suddenly and mysteriously.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 524464,
+          "char_end": 524482,
+          "text": "view in the middle",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 236882,
+          "char_end": 236897,
+          "text": "day of St. John",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 31392,
+          "char_end": 31417,
+          "text": "suddenly and mysteriously",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "948751bf5209",
+      "sentence": "It among the grass, stole was of any.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 213122,
+          "char_end": 213140,
+          "text": "it among the grass",
+          "role": "seed"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 613010,
+          "char_end": 613026,
+          "text": "stole was of any",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "8652aa72f33f",
+      "sentence": "An opinion of either, on sixty country carts.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 136063,
+          "char_end": 136083,
+          "text": "an opinion of either",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 258389,
+          "char_end": 258411,
+          "text": "on sixty country carts",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "9ef8805a148a",
+      "sentence": "Passage which I have, he asks you if.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 200101,
+          "char_end": 200121,
+          "text": "passage which I have",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 66471,
+          "char_end": 66485,
+          "text": "he asks you if",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "505b889766bb",
+      "sentence": "As solid as my, you to remember that, a constant look-out.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 261312,
+          "char_end": 261326,
+          "text": "as solid as my",
+          "role": "seed"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 238558,
+          "char_end": 238578,
+          "text": "you to remember that",
+          "role": "continuation"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 685289,
+          "char_end": 685308,
+          "text": "a constant look-out",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "bc46ab1108d2",
+      "sentence": "From these facts I, who earnestly wish to, pour y faire.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 320407,
+          "char_end": 320425,
+          "text": "From these facts I",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 267178,
+          "char_end": 267199,
+          "text": "who earnestly wish to",
+          "role": "continuation"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 141134,
+          "char_end": 141146,
+          "text": "pour y faire",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "e8cf3eabb09f",
+      "sentence": "Out in this way, East. He studied under, un message en.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 214520,
+          "char_end": 214535,
+          "text": "out in this way",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 11116,
+          "char_end": 11138,
+          "text": "East. He studied under",
+          "role": "continuation"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 315940,
+          "char_end": 315953,
+          "text": "un message en",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "d791e407611f",
+      "sentence": "A wise man; for, Obedient to her eye.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 77466,
+          "char_end": 77481,
+          "text": "a wise man; for",
+          "role": "seed"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 81332,
+          "char_end": 81351,
+          "text": "Obedient to her eye",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "0749ee23d267",
+      "sentence": "Ten thousand thousand versts, but multitudes of lambs, N.E. They.",
+      "fragments": [
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 331493,
+          "char_end": 331521,
+          "text": "ten thousand thousand versts",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 9645,
+          "char_end": 9668,
+          "text": "but multitudes of lambs",
+          "role": "continuation"
+        },
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 118436,
+          "char_end": 118445,
+          "text": "N.E. They",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "8c70ed43f056",
+      "sentence": "Low overflowed isles the, And round the tent.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 283003,
+          "char_end": 283027,
+          "text": "low overflowed isles the",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 4712,
+          "char_end": 4730,
+          "text": "And round the tent",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "46d401adc98f",
+      "sentence": "Words, and outward show, of Tibet. However, once.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 278161,
+          "char_end": 278184,
+          "text": "words, and outward show",
+          "role": "seed"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 343226,
+          "char_end": 343249,
+          "text": "of Tibet. However, once",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e884f42b65c4",
+      "sentence": "His body represents the, was very weary of.",
+      "fragments": [
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 58141,
+          "char_end": 58164,
+          "text": "his body represents the",
+          "role": "seed"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 103378,
+          "char_end": 103395,
+          "text": "was very weary of",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "bbc4842fc456",
+      "sentence": "Little rain fell, that, but that it is, non-compliance would almost.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 308853,
+          "char_end": 308875,
+          "text": "little rain fell, that",
+          "role": "seed"
+        },
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 34860,
+          "char_end": 34874,
+          "text": "but that it is",
+          "role": "continuation"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 122930,
+          "char_end": 122957,
+          "text": "non-compliance would almost",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "be70c740d8cb",
+      "sentence": "To eat; but, unlike, conceive it as determined, this round and.",
+      "fragments": [
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 152188,
+          "char_end": 152207,
+          "text": "to eat; but, unlike",
+          "role": "seed"
+        },
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 477913,
+          "char_end": 477938,
+          "text": "conceive it as determined",
+          "role": "continuation"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 542281,
+          "char_end": 542295,
+          "text": "this round and",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "3f38c8880320",
+      "sentence": "The gardener told him, then the other, looking.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 349813,
+          "char_end": 349834,
+          "text": "The gardener told him",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 228969,
+          "char_end": 228992,
+          "text": "then the other, looking",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
