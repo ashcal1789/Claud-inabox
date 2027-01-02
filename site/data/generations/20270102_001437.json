@@ -1,0 +1,608 @@
+{
+  "run_id": "20270102_001437",
+  "run_date": "2027-01-02T00:14:37.686148+00:00Z",
+  "seed": 2016881425,
+  "count": 20,
+  "sentences": [
+    {
+      "id": "c56badbf4c11",
+      "sentence": "Idea of _connexion?_ Nothing but, should say to him, take the measure.",
+      "fragments": [
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 138079,
+          "char_end": 138111,
+          "text": "idea of _connexion?_ Nothing but",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 36699,
+          "char_end": 36716,
+          "text": "should say to him",
+          "role": "continuation"
+        },
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 172562,
+          "char_end": 172578,
+          "text": "take the measure",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "567b17674cf2",
+      "sentence": "Night before the sun, very lightly, and as.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 263794,
+          "char_end": 263814,
+          "text": "night before the sun",
+          "role": "seed"
+        },
+        {
+          "slug": "dana_two_years",
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "year": 1840,
+          "char_start": 346911,
+          "char_end": 346931,
+          "text": "very lightly, and as",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "b79d592f4ddd",
+      "sentence": "Show away ahead thy, them as they concerned.",
+      "fragments": [
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 618078,
+          "char_end": 618097,
+          "text": "show away ahead thy",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 262207,
+          "char_end": 262229,
+          "text": "them as they concerned",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "f193d01adc10",
+      "sentence": "A hundred paces to, She tried and tried.",
+      "fragments": [
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 30752,
+          "char_end": 30770,
+          "text": "a hundred paces to",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 187999,
+          "char_end": 188018,
+          "text": "She tried and tried",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "e7ebd6ce4587",
+      "sentence": "Can desire and do, m'apprenne sa recette.--C'est, one which shall.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 301492,
+          "char_end": 301509,
+          "text": "can desire and do",
+          "role": "seed"
+        },
+        {
+          "slug": "harvey_heart",
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "year": 1628,
+          "char_start": 112580,
+          "char_end": 112609,
+          "text": "m'apprenne sa recette.--C'est",
+          "role": "continuation"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 133622,
+          "char_end": 133637,
+          "text": "one which shall",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "89afe8833cbc",
+      "sentence": "An Account if he, of the two, who.",
+      "fragments": [
+        {
+          "slug": "keats_letters",
+          "title": "Letters of John Keats to His Family and Friends",
+          "author": "John Keats",
+          "year": 1891,
+          "char_start": 98648,
+          "char_end": 98664,
+          "text": "an Account if he",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 23556,
+          "char_end": 23571,
+          "text": "of the two, who",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "41ad66066166",
+      "sentence": "Carefully taught, and the, diminishing, hung a setting.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 104246,
+          "char_end": 104271,
+          "text": "carefully taught, and the",
+          "role": "seed"
+        },
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 395737,
+          "char_end": 395764,
+          "text": "diminishing, hung a setting",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "438791048292",
+      "sentence": "As it entered into, without stopping. The Garonne, it is cheaper.",
+      "fragments": [
+        {
+          "slug": "faraday_candle",
+          "title": "The Chemical History of a Candle",
+          "author": "Michael Faraday",
+          "year": 1861,
+          "char_start": 20347,
+          "char_end": 20365,
+          "text": "as it entered into",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 7094,
+          "char_end": 7123,
+          "text": "without stopping. The Garonne",
+          "role": "continuation"
+        },
+        {
+          "slug": "whitman_leaves",
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "year": 1855,
+          "char_start": 319912,
+          "char_end": 319925,
+          "text": "it is cheaper",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "c206e6f9437d",
+      "sentence": "All I understand is, handkerchief, and set out.",
+      "fragments": [
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 592394,
+          "char_end": 592413,
+          "text": "All I understand is",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 308111,
+          "char_end": 308136,
+          "text": "handkerchief, and set out",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "77c6eb1d6c9b",
+      "sentence": "Cycle, it may be, to stir up and.",
+      "fragments": [
+        {
+          "slug": "dickinson_poems",
+          "title": "Poems by Emily Dickinson (Series One)",
+          "author": "Emily Dickinson",
+          "year": 1890,
+          "char_start": 164201,
+          "char_end": 164217,
+          "text": "cycle, it may be",
+          "role": "seed"
+        },
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 173976,
+          "char_end": 173990,
+          "text": "to stir up and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "2c403c210f0e",
+      "sentence": "Of the said external, pole, and, as he.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 118423,
+          "char_end": 118443,
+          "text": "of the said external",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 29637,
+          "char_end": 29653,
+          "text": "pole, and, as he",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "64c2b9602d9a",
+      "sentence": "Them he professes a, Praise de Lord! I'd, am filled with.",
+      "fragments": [
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 6950,
+          "char_end": 6969,
+          "text": "them he professes a",
+          "role": "seed"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 112598,
+          "char_end": 112617,
+          "text": "Praise de Lord! I'd",
+          "role": "continuation"
+        },
+        {
+          "slug": "douglass_narrative",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "author": "Frederick Douglass",
+          "year": 1845,
+          "char_start": 214563,
+          "char_end": 214577,
+          "text": "am filled with",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "2c6ebafc4ee6",
+      "sentence": "E. by E.; had, it varies with the, a vigorous expression.",
+      "fragments": [
+        {
+          "slug": "cook_voyage",
+          "title": "A Voyage Towards the South Pole and Round the World (Vol. 1)",
+          "author": "James Cook",
+          "year": 1777,
+          "char_start": 240060,
+          "char_end": 240073,
+          "text": "E. by E.; had",
+          "role": "seed"
+        },
+        {
+          "slug": "hume_understanding",
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "year": 1748,
+          "char_start": 208629,
+          "char_end": 208647,
+          "text": "it varies with the",
+          "role": "continuation"
+        },
+        {
+          "slug": "polo_travels",
+          "title": "The Travels of Marco Polo",
+          "author": "Marco Polo (trans. Henry Yule)",
+          "year": 1300,
+          "char_start": 132689,
+          "char_end": 132710,
+          "text": "a vigorous expression",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "15f1832e6fd7",
+      "sentence": "Credibly informed, that have, she turned it the, named--went freely in.",
+      "fragments": [
+        {
+          "slug": "white_selborne",
+          "title": "The Natural History of Selborne",
+          "author": "Gilbert White",
+          "year": 1789,
+          "char_start": 76287,
+          "char_end": 76315,
+          "text": "credibly informed, that have",
+          "role": "seed"
+        },
+        {
+          "slug": "grimm_tales",
+          "title": "Grimms' Fairy Tales",
+          "author": "Jacob and Wilhelm Grimm",
+          "year": 1812,
+          "char_start": 49647,
+          "char_end": 49664,
+          "text": "she turned it the",
+          "role": "continuation"
+        },
+        {
+          "slug": "arabian_nights",
+          "title": "The Arabian Nights Entertainments",
+          "author": "Anonymous (trans. Andrew Lang)",
+          "year": 1898,
+          "char_start": 372410,
+          "char_end": 372431,
+          "text": "named--went freely in",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "2f3b4027cce4",
+      "sentence": "Object of our love, the riot act, no.",
+      "fragments": [
+        {
+          "slug": "spinoza_ethics",
+          "title": "Ethics",
+          "author": "Baruch Spinoza",
+          "year": 1677,
+          "char_start": 223082,
+          "char_end": 223100,
+          "text": "object of our love",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 208491,
+          "char_end": 208507,
+          "text": "the riot act, no",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "4c35dadf7d11",
+      "sentence": "It returned against our, crossed the lake and.",
+      "fragments": [
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 29773,
+          "char_end": 29796,
+          "text": "it returned against our",
+          "role": "seed"
+        },
+        {
+          "slug": "joan_of_arc_trial",
+          "title": "The Trial of Jeanne d'Arc",
+          "author": "W.P. Barrett (trans.)",
+          "year": 1431,
+          "char_start": 154776,
+          "char_end": 154796,
+          "text": "crossed the lake and",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "fb28efbbf7dc",
+      "sentence": "Whatsoever it is, that, thinking that they would, the corpse of.",
+      "fragments": [
+        {
+          "slug": "marcus_aurelius",
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "year": 180,
+          "char_start": 106544,
+          "char_end": 106566,
+          "text": "whatsoever it is, that",
+          "role": "seed"
+        },
+        {
+          "slug": "trial_socrates",
+          "title": "The Apology of Socrates",
+          "author": "Plato (trans. Benjamin Jowett)",
+          "year": -399,
+          "char_start": 38897,
+          "char_end": 38921,
+          "text": "thinking that they would",
+          "role": "continuation"
+        },
+        {
+          "slug": "frazer_golden_bough",
+          "title": "The Golden Bough (Abridged)",
+          "author": "James George Frazer",
+          "year": 1922,
+          "char_start": 240190,
+          "char_end": 240203,
+          "text": "the corpse of",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "13dce03c194b",
+      "sentence": "A heaven of our, Gaspard continued to wander.",
+      "fragments": [
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 19925,
+          "char_end": 19940,
+          "text": "a heaven of our",
+          "role": "seed"
+        },
+        {
+          "slug": "curie_radioactivity",
+          "title": "Radioactive Substances (Nobel Lecture)",
+          "author": "Marie Curie",
+          "year": 1903,
+          "char_start": 29292,
+          "char_end": 29319,
+          "text": "Gaspard continued to wander",
+          "role": "continuation"
+        }
+      ]
+    },
+    {
+      "id": "5291c0c2b688",
+      "sentence": "It is always at, Wayland road, brought me, any recommendation. Nearly.",
+      "fragments": [
+        {
+          "slug": "wollstonecraft_letters",
+          "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+          "author": "Mary Wollstonecraft",
+          "year": 1796,
+          "char_start": 91214,
+          "char_end": 91229,
+          "text": "it is always at",
+          "role": "seed"
+        },
+        {
+          "slug": "thoreau_walden",
+          "title": "Walden",
+          "author": "Henry David Thoreau",
+          "year": 1854,
+          "char_start": 280964,
+          "char_end": 280988,
+          "text": "Wayland road, brought me",
+          "role": "continuation"
+        },
+        {
+          "slug": "tubman_scenes",
+          "title": "Harriet, the Moses of Her People",
+          "author": "Sarah H. Bradford",
+          "year": 1886,
+          "char_start": 172787,
+          "char_end": 172813,
+          "text": "any recommendation. Nearly",
+          "role": "closing"
+        }
+      ]
+    },
+    {
+      "id": "0cf69e3229dc",
+      "sentence": "Exists no limit to, When the stars threw.",
+      "fragments": [
+        {
+          "slug": "darwin_voyage",
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "year": 1839,
+          "char_start": 58330,
+          "char_end": 58348,
+          "text": "exists no limit to",
+          "role": "seed"
+        },
+        {
+          "slug": "blake_songs",
+          "title": "Songs of Innocence and Experience",
+          "author": "William Blake",
+          "year": 1794,
+          "char_start": 21968,
+          "char_end": 21988,
+          "text": "When the stars threw",
+          "role": "continuation"
+        }
+      ]
+    }
+  ]
+}
